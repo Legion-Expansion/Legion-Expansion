@@ -1,5 +1,14 @@
 # CHANGELOG
 
+## Unreleased
+
+### AI
+
+- The AI now builds Chariots and uses them to send fabbers to other planets
+- A full Supernova no longer stops an Iron Dome in the same base from building missiles
+- The AI now builds a Kosmos over planets smaller than radius 250
+- The AI now builds an Iron Dome in a base that holds its commander, as the vanilla AI does
+
 ## v1.34.2 - 2026-11-28
 
 ### Balance
