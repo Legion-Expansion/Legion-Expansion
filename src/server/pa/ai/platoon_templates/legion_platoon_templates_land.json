@@ -109,7 +109,7 @@
           "squad": "Defense"
         },
         {
-          "unit_types": "Land & Scout - Titan",
+          "unit_types": "Land & Scout & Mobile - Titan",
           "min_count": 0,
           "percent": 0.05,
           "squad": "Defense"
@@ -167,7 +167,7 @@
           "squad": "Defense"
         },
         {
-          "unit_types": "Land & Scout - Titan",
+          "unit_types": "Land & Scout & Mobile - Titan",
           "min_count": 0,
           "percent": 0.05,
           "squad": "Defense"

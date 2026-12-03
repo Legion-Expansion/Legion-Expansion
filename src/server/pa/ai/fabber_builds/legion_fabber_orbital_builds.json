@@ -337,11 +337,6 @@
             "test_type": "CanAffordBuildDemand"
           },
           {
-            "test_type": "PlanetCount",
-            "compare0": ">=",
-            "value0": 3
-          },
-          {
             "test_type": "PlanetIsMainEcoBase",
             "boolean": false
           },
