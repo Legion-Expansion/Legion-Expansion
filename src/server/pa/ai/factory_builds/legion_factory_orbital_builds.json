@@ -285,7 +285,7 @@
       "name": "Legion - Orbital Lander",
       "to_build": "LegionOrbitalBasicTransport",
       "instance_count": 1,
-      "priority": 0,
+      "priority": 111,
       "max_num_assisters": 5,
       "builders": ["LegionFactoryBasicOrbital"],
       "build_conditions": [
