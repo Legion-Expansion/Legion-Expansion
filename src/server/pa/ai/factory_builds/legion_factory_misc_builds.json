@@ -13,7 +13,7 @@
           },
           {
             "test_type": "FactoryHasOpenSlot",
-            "string0": "nuke"
+            "string0": "legion_nuke"
           }
         ]
       ]
@@ -39,7 +39,7 @@
           },
           {
             "test_type": "FactoryHasOpenSlot",
-            "string0": "nuke"
+            "string0": "legion_nuke"
           }
         ]
       ]
@@ -57,7 +57,7 @@
           },
           {
             "test_type": "FactoryHasOpenSlot",
-            "string0": "antinuke"
+            "string0": "legion_antinuke"
           }
         ]
       ]
