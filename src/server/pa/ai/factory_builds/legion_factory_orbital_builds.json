@@ -285,7 +285,7 @@
       "name": "Legion - Orbital Lander",
       "to_build": "LegionOrbitalBasicTransport",
       "instance_count": 1,
-      "priority": 0,
+      "priority": 111,
       "max_num_assisters": 5,
       "builders": ["LegionFactoryBasicOrbital"],
       "build_conditions": [
@@ -386,6 +386,25 @@
             "unit_type_string0": "Orbital & (Recon | Scout) & Advanced - Structure",
             "compare0": "<",
             "value0": 250
+          }
+        ],
+        [
+          {
+            "test_type": "PlanetIsGasGiant",
+            "boolean": false
+          },
+          {
+            "test_type": "CanAffordBuildDemand"
+          },
+          {
+            "test_type": "CanAffordPotentialDrain",
+            "string0": "LegionOrbitalAdvancedRadar"
+          },
+          {
+            "test_type": "UnitCountOnPlanet",
+            "unit_type_string0": "Orbital & (Recon | Scout) & Advanced - Structure",
+            "compare0": "<",
+            "value0": 1
           }
         ],
         [
