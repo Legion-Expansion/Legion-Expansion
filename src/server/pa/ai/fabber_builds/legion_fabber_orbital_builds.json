@@ -213,7 +213,7 @@
           },
           {
             "test_type": "UnitCountOnPlanet",
-            "unit_type_string0": "Orbital & Factory - Land",
+            "unit_type_string0": "Orbital & Factory - Land - Artillery",
             "compare0": "<=",
             "value0": 3
           },
