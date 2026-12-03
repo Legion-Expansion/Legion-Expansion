@@ -402,6 +402,25 @@
           },
           {
             "test_type": "UnitCountOnPlanet",
+            "unit_type_string0": "Orbital & (Recon | Scout) & Advanced - Structure",
+            "compare0": "<",
+            "value0": 1
+          }
+        ],
+        [
+          {
+            "test_type": "PlanetIsGasGiant",
+            "boolean": false
+          },
+          {
+            "test_type": "CanAffordBuildDemand"
+          },
+          {
+            "test_type": "CanAffordPotentialDrain",
+            "string0": "LegionOrbitalAdvancedRadar"
+          },
+          {
+            "test_type": "UnitCountOnPlanet",
             "unit_type_string0": "Orbital & Fighter",
             "compare0": ">",
             "value0": 2
