@@ -12,7 +12,8 @@
             "test_type": "CanAffordBuildDemand"
           },
           {
-            "test_type": "FactoryHasOpenSlot"
+            "test_type": "FactoryHasOpenSlot",
+            "string0": "nuke"
           }
         ]
       ]
@@ -37,7 +38,8 @@
             "value0": 0
           },
           {
-            "test_type": "FactoryHasOpenSlot"
+            "test_type": "FactoryHasOpenSlot",
+            "string0": "nuke"
           }
         ]
       ]
@@ -54,7 +56,8 @@
             "test_type": "CanAffordBuildDemand"
           },
           {
-            "test_type": "FactoryHasOpenSlot"
+            "test_type": "FactoryHasOpenSlot",
+            "string0": "antinuke"
           }
         ]
       ]
