@@ -83,6 +83,7 @@
           },
           {
             "test_type": "FactorySlotsEmpty",
+            "string0": "legion_antinuke",
             "boolean": true
           }
         ]
