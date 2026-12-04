@@ -156,6 +156,9 @@
     "LegionDefenseBasicLandII": {
       "spec_id": "/pa/units/land/l_t1_turret_adv/l_t1_turret_adv.json"
     },
+    "LegionDefenseBasicMine": {
+      "spec_id": "/pa/units/land/l_land_mine/l_land_mine.json"
+    },
     "LegionDefenseBasicNaval": {
       "spec_id": "/pa/units/sea/l_torpedo_launcher/l_torpedo_launcher.json"
     },
