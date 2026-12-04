@@ -153,7 +153,9 @@ writes them at step 6:
   nukes (`FACTION_NUKE_AMMO`). Bugs and Exiles depend on the Faction Compatibility Mod
   (`com.pa.ferretmaster.commander-merge`, priority 90). It comes before Legion in the mount order,
   so its copies of the vanilla Anti-Nuke Launcher and Iron Dome tools, which list every faction's
-  nukes, win over Legion's.
+  nukes, win over Legion's. While it ships no Ward tool, Legion's Ward shadow is the one that loads.
+  If it ships one, `FACTION_NUKE_AMMO` and its four `ALLOW_MISSING_FILES` entries stop having any
+  effect.
 - **Metal extractor `replaceable_units`** — cross-faction mex upgrade paths.
 - **Mine sight-layer hack** — every vanilla unit with a `mine` observer item gains a matching radar
   observer item.

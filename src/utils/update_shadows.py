@@ -49,8 +49,9 @@ L_HOVER_TANK_ADV_AMMO = "/pa/units/land/l_hover_tank_adv/l_hover_tank_adv_ammo.j
 L_NUKE_AMMO = "/pa/units/land/l_nuke_launcher/l_nuke_launcher_ammo.json"
 L_ORBITAL_DROPPER_AMMO = "/pa/units/orbital/l_orbital_dropper/l_orbital_dropper_ammo.json"
 
-# The Faction Compatibility Mod, which Bugs and Exiles depend on, adds these to
-# the vanilla Anti-Nuke Launcher and the Iron Dome, but not to the Ward.
+# The Faction Compatibility Mod, which Bugs and Exiles depend on, lists these for
+# the vanilla Anti-Nuke Launcher and the Iron Dome. While it ships no Ward tool,
+# Legion's Ward shadow is the one that loads, so it has to list them.
 FACTION_NUKE_AMMO = [
     "/pa/units/structure/bug_nuke/ammo/bug_nuke_ammo.json",
     "/pa/units/land/missile_facility/large_stun_ammo.json",
