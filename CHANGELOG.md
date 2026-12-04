@@ -1,6 +1,6 @@
 # CHANGELOG
 
-## Unreleased
+## v1.34.4 - 2026-12-04
 
 ### AI
 
