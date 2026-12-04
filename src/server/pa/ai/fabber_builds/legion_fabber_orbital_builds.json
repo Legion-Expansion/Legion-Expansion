@@ -213,7 +213,7 @@
           },
           {
             "test_type": "UnitCountOnPlanet",
-            "unit_type_string0": "Orbital & Factory - Land",
+            "unit_type_string0": "Orbital & Factory - Land - Artillery",
             "compare0": "<=",
             "value0": 3
           },
@@ -335,11 +335,6 @@
           },
           {
             "test_type": "CanAffordBuildDemand"
-          },
-          {
-            "test_type": "PlanetCount",
-            "compare0": ">=",
-            "value0": 3
           },
           {
             "test_type": "PlanetIsMainEcoBase",

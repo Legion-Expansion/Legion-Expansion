@@ -1646,50 +1646,6 @@
       }
     },
     {
-      "name": "Legion - Wall",
-      "to_build": "LegionStructureBasicWall",
-      "instance_count": 1,
-      "priority": 0,
-      "base_sort": "FromPerimeter",
-      "builders": ["AnyLegionFabberBasic", "AnyLegionFabberAdvanced"],
-      "build_conditions": [
-        [
-          {
-            "test_type": "CanAffordBuildDemand"
-          },
-          {
-            "test_type": "UnitCountInBase",
-            "unit_type_string0": "Structure & Defense",
-            "compare0": ">=",
-            "value0": 1
-          },
-          {
-            "test_type": "CanFindPlaceToBuild",
-            "string0": "LegionStructureBasicWall"
-          }
-        ]
-      ],
-      "placement_rules": {
-        "placement_type": "FromMainBasePerimeter",
-        "unit_count_rules": [
-          {
-            "unit_type_string": "Structure & Defense - AirDefense",
-            "alliance": "Ally",
-            "compare_type": ">=",
-            "range": 8,
-            "count": 1
-          },
-          {
-            "unit_type_string": "Structure & Wall",
-            "alliance": "Ally",
-            "compare_type": "<",
-            "range": 20,
-            "count": 4
-          }
-        ]
-      }
-    },
-    {
       "name": "Legion - Shield",
       "to_build": "LegionDefenseAdvancedShield",
       "instance_count": 1,
@@ -2056,6 +2012,29 @@
             "unit_type_string0": "Structure & ((EnergyProduction & Advanced) | Factory)",
             "compare0": ">=",
             "value0": 3
+          },
+          {
+            "test_type": "CanFindPlaceToBuild",
+            "string0": "LegionDefenseAdvancedAntiNukeSilo"
+          }
+        ],
+        [
+          {
+            "test_type": "CanAffordPotentialDrain",
+            "string0": "LegionDefenseAdvancedAntiNukeSilo"
+          },
+          {
+            "test_type": "SystemToPlanetThreatRatio",
+            "string0": "Nuke",
+            "string1": "AntiNuke",
+            "compare0": ">",
+            "value0": 1.75
+          },
+          {
+            "test_type": "UnitCountInBase",
+            "unit_type_string0": "Commander",
+            "compare0": ">",
+            "value0": 0
           },
           {
             "test_type": "CanFindPlaceToBuild",
