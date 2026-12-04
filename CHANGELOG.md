@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## Unreleased
+
+### Bugfix
+
+- The Ward now shoots down Bugs Faction and Exiles nuclear missiles
+
 ## v1.34.3 - 2026-12-04
 
 ### AI

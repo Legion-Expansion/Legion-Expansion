@@ -149,7 +149,11 @@ writes them at step 6:
   the server output once `check_mod` has run.
 - **`anti_entity_targets`** — vanilla interceptors (anti-nuke, anti-AA, anti-tac, anti-drop) get the
   Legion ammo specs appended. Adding or renaming a Legion projectile means editing the matching
-  hard-coded list in this script.
+  hard-coded list in this script. The Ward (`tank_anti_nuke`) also gets the Bugs Faction and Exiles
+  nukes (`FACTION_NUKE_AMMO`). Bugs and Exiles depend on the Faction Compatibility Mod
+  (`com.pa.ferretmaster.commander-merge`, priority 90). It comes before Legion in the mount order,
+  so its copies of the vanilla Anti-Nuke Launcher and Iron Dome tools, which list every faction's
+  nukes, win over Legion's.
 - **Metal extractor `replaceable_units`** — cross-faction mex upgrade paths.
 - **Mine sight-layer hack** — every vanilla unit with a `mine` observer item gains a matching radar
   observer item.
@@ -217,8 +221,9 @@ Only files that actually differ from the resolved vanilla spec are written out.
   files that the build ships out of the release commit, and a `.gitattributes` changes the bytes
   that git records for them, for example with `eol=crlf`.
 - Both modinfos pass `pa_tools.mod.checker.check_modinfo`.
-- No missing referenced files, except the `ALLOW_MISSING_FILES` allowlist (currently Bugs Faction
-  extractors, referenced for cross-mod compatibility without requiring that mod be installed).
+- No missing referenced files, except the `ALLOW_MISSING_FILES` allowlist (currently the Bugs
+  Faction extractors and nuke, and the Exiles nukes, referenced for cross-mod compatibility without
+  requiring those mods to be installed).
 - No `.json` or `.pfx` file from `src/shared`, `src/client`, or `src/server` names a file in a
   different case, or with a trailing dot, than the file on disk. The references are the strings
   that the missing-file check reads, such as `/pa/...` paths; a `coui://` path, and a path in a

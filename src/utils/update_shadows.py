@@ -49,6 +49,15 @@ L_HOVER_TANK_ADV_AMMO = "/pa/units/land/l_hover_tank_adv/l_hover_tank_adv_ammo.j
 L_NUKE_AMMO = "/pa/units/land/l_nuke_launcher/l_nuke_launcher_ammo.json"
 L_ORBITAL_DROPPER_AMMO = "/pa/units/orbital/l_orbital_dropper/l_orbital_dropper_ammo.json"
 
+# The Faction Compatibility Mod, which Bugs and Exiles depend on, adds these to
+# the vanilla Anti-Nuke Launcher and the Iron Dome, but not to the Ward.
+FACTION_NUKE_AMMO = [
+    "/pa/units/structure/bug_nuke/ammo/bug_nuke_ammo.json",
+    "/pa/units/land/missile_facility/large_stun_ammo.json",
+    "/pa/units/land/missile_facility/large_DOT_ammo.json",
+    "/pa/units/land/missile_facility/precision_strike_ammo.json",
+]
+
 # Vanilla interceptors, and the Legion projectiles each has to be able to shoot
 # down. check_patch_coverage() holds this to every vanilla file carrying the key.
 ANTI_ENTITY_PATCHES = {
@@ -63,7 +72,8 @@ ANTI_ENTITY_PATCHES = {
     "/pa/units/land/anti_nuke_launcher/anti_nuke_launcher_tool_weapon.json": [
         L_NUKE_AMMO
     ],
-    "/pa/units/land/tank_anti_nuke/tank_anti_nuke_tool_weapon.json": [L_NUKE_AMMO],
+    "/pa/units/land/tank_anti_nuke/tank_anti_nuke_tool_weapon.json": [L_NUKE_AMMO]
+    + FACTION_NUKE_AMMO,
     # Anti-Tac missile
     "/pa/units/land/bot_sniper/bot_sniper_beam_tool_weapon.json": [
         L_HOVER_TANK_ADV_AMMO,

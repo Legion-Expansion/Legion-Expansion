@@ -576,6 +576,11 @@ def check_mod(client_output_dir, server_output_dir, source_files):
         # Bugs Faction
         "/pa/units/structure/bug_basic_extractor/bug_basic_extractor.json",
         "/pa/units/structure/bug_advanced_extractor/bug_advanced_extractor.json",
+        "/pa/units/structure/bug_nuke/ammo/bug_nuke_ammo.json",
+        # Exiles
+        "/pa/units/land/missile_facility/large_stun_ammo.json",
+        "/pa/units/land/missile_facility/large_DOT_ammo.json",
+        "/pa/units/land/missile_facility/precision_strike_ammo.json",
     ]
     for allowed_missing in ALLOW_MISSING_FILES:
         report.file_issues.pop(allowed_missing, None)
