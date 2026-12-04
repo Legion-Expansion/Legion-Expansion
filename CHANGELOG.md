@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## Unreleased
+
+### AI
+
+- AI mods can now have the AI build Spoilers: the AI unit map now names them
+
 ## v1.34.3 - 2026-12-04
 
 ### AI
