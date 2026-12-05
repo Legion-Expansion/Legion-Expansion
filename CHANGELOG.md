@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## Unreleased
+
+### Balance
+
+- Peacekeeper and Patriot now stop as soon as they are ordered to, like the other Legion bots
+
 ## v1.34.4 - 2026-12-04
 
 ### AI
