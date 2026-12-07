@@ -6,6 +6,10 @@
 
 - Peacekeeper and Patriot now stop as soon as they are ordered to, like the other Legion bots
 
+### AI
+
+- Once a Planetary Annihilation update supports it, the AI stops sending Legion land raid platoons after targets on the seabed just because one of their units can hit them
+
 ## v1.34.4 - 2026-12-04
 
 ### AI
