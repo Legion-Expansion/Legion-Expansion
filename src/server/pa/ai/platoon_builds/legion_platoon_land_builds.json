@@ -106,7 +106,8 @@
           }
         ]
       ],
-      "task_type": "LandAttack"
+      "task_type": "LandAttack",
+      "target_layers": ["WL_AnySurface"]
     },
     {
       "name": "Legion - Land Raid Platoon Medium",
@@ -132,7 +133,8 @@
           }
         ]
       ],
-      "task_type": "LandAttack"
+      "task_type": "LandAttack",
+      "target_layers": ["WL_AnySurface"]
     },
     {
       "name": "Legion - Land Raid Platoon Large",
@@ -158,7 +160,8 @@
           }
         ]
       ],
-      "task_type": "LandAttack"
+      "task_type": "LandAttack",
+      "target_layers": ["WL_AnySurface"]
     },
     {
       "name": "Legion - Land Raid Platoon XLarge",
@@ -184,7 +187,8 @@
           }
         ]
       ],
-      "task_type": "LandAttack"
+      "task_type": "LandAttack",
+      "target_layers": ["WL_AnySurface"]
     },
     {
       "name": "Legion - Land Raid Platoon Max",
@@ -210,7 +214,8 @@
           }
         ]
       ],
-      "task_type": "LandAttack"
+      "task_type": "LandAttack",
+      "target_layers": ["WL_AnySurface"]
     }
   ]
 }
