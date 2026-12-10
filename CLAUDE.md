@@ -388,6 +388,11 @@ git-flow: `master` (release only, never commit directly) ← `develop` ← `feat
 Commits are small and single-purpose, with a concise subject and detail in the body. A PR changes
 only what the request needs — no drive-by reformatting or clean-up.
 
+Legion has no test suite, and starting one is a separate project. Decline a review finding whose
+fix is "add a test"; do not add a test harness to a PR to meet it. A finding about a real defect
+still stands: check it by hand, for example with a direct call to the function, and say how in
+the PR's testing section.
+
 `CHANGELOG.md` is user-facing, newest first, with an `## Unreleased` section at the top and
 `### General` / `### Balance` / `### Bugfix` / `### AI` / `### Translations` subsections.
 
