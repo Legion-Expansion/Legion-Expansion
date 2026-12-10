@@ -389,8 +389,25 @@ only what the request needs — no drive-by reformatting or clean-up.
 
 `install_prod.py` writes into `../com.pa.legion-expansion-client` and
 `../com.pa.legion-expansion-server` — sibling clones of this repo's directory, which must exist
-first. Order: bump the `src/base_modinfo.json` version → merge `develop` into `master` → tag the
-release → run `install_prod.py` → review, commit and push each of the two repos separately.
+first. The repo's GitHub releases are immutable, so a published release's tag can never be used
+again. Keep the steps that cannot be undone until last:
+
+1. On `develop`, give the CHANGELOG's `## Unreleased` heading the version, and set the same
+   version in `src/base_modinfo.json` (`version`) and `.sonarcloud.properties`
+   (`sonar.projectVersion`). Commit.
+2. Merge `develop` into `master` locally with `--no-ff`. `git diff develop master` must then be
+   empty.
+3. Run `python src/install_prod.py < /dev/null`. With stdin closed, a gate stop ends in an
+   `EOFError` instead of waiting at `input()`.
+4. Review each release repo's diff against the version's CHANGELOG section.
+5. Push `develop` and `master`.
+6. Tag the `master` merge commit yourself (`git tag vX.Y.Z <merge SHA>`) and push the tag. Do not
+   let `gh release create` make the tag: it tags the default branch, `develop`, which put v1.34.1
+   on the prep commit instead of the merge.
+7. Commit (`Release vX.Y.Z`) and push each release repo separately.
+8. Publish with
+   `gh release create vX.Y.Z --verify-tag --title vX.Y.Z --notes-file <file> --discussion-category Announcements`.
+   The notes are the version's CHANGELOG section without its `##` heading.
 
 The release clones have `core.ignorecase` on, so `git add` records nothing when a built file
 changes only the case of its name, and the old name ships. After the build, `install_prod.py`
