@@ -4,8 +4,8 @@
 
 ### Balance
 
-- Peacekeeper and Patriot now stop as soon as they are ordered to, like the other Legion bots
-- Torpedoes now target Stokes before other mobile units, as they do Slammers
+- Peacekeeper and Patriot now stop as soon as they are ordered to
+- Torpedoes now target Stokes before other mobile units
 
 ### AI
 
