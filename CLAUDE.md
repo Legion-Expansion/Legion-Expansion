@@ -164,6 +164,12 @@ writes them at step 6:
 
 Only files that actually differ from the resolved vanilla spec are written out.
 
+The shadows make vanilla units interact with **Legion** content only. Do not add another
+faction's units or projectiles to them, such as the Bugs or Exiles nukes to an interceptor's
+`anti_entity_targets`. Cross-faction interaction belongs to that faction's mod or to
+Commander-Merger (`com.pa.ferretmaster.commander-merge`), a dependency of the Bugs and Exiles
+mods, which already gives the vanilla nuke interceptors every faction's nukes.
+
 ### `check.py` gates
 
 - Each file path that the build copies from `src/shared`, `src/client`, and `src/server`, compared
