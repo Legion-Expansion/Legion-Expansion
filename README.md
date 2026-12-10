@@ -125,9 +125,9 @@ The script in `src/install_prod.py` depends on those locations.
 
 #### Release Using `src/install_prod.py`
 
-1. Bump the version number in `src/base_modinfo.json`
+1. Bump the version number in `src/base_modinfo.json` and `.sonarcloud.properties`, and rename
+   the CHANGELOG's `## Unreleased` heading to the version and date
 1. Merge develop into master
-1. Create release from master and tag with version number
 1. Run `src/install_prod.py`
 1. Inspect output and check for errors or warnings
 1. Check that the output has a `CHECK CASE` line for each release repo. The `RENAME` lines under
@@ -141,6 +141,11 @@ The script in `src/install_prod.py` depends on those locations.
 1. Add all the changes `git add .`
 1. Create a commit that describes the update
 1. Repeat those steps for `../com.pa.legion-expansion-server`
+1. Push develop and master
+1. Tag the master merge commit with the version number and push the tag. Do not let the release
+   create the tag: it would tag develop, and releases are immutable, so the tag cannot be moved
+1. Push both release repos
+1. Create the release from that tag
 
 ### Units
 

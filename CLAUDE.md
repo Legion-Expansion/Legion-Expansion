@@ -403,13 +403,13 @@ the PR's testing section.
 first. The repo's GitHub releases are immutable, so a published release's tag can never be used
 again. Keep the steps that cannot be undone until last:
 
-1. On `develop`, give the CHANGELOG's `## Unreleased` heading the version, and set the same
-   version in `src/base_modinfo.json` (`version`) and `.sonarcloud.properties`
+1. On `develop`, rename the CHANGELOG's `## Unreleased` heading to `## vX.Y.Z - YYYY-MM-DD`,
+   and set the same version in `src/base_modinfo.json` (`version`) and `.sonarcloud.properties`
    (`sonar.projectVersion`). Commit.
 2. Merge `develop` into `master` locally with `--no-ff`. `git diff develop master` must then be
    empty.
-3. Run `python src/install_prod.py < /dev/null`. With stdin closed, a gate stop ends in an
-   `EOFError` instead of waiting at `input()`.
+3. In Git Bash, run `python src/install_prod.py < /dev/null`. With stdin closed, a gate stop
+   ends in an `EOFError` instead of waiting at `input()`.
 4. Review each release repo's diff against the version's CHANGELOG section.
 5. Push `develop` and `master`.
 6. Tag the `master` merge commit yourself (`git tag vX.Y.Z <merge SHA>`) and push the tag. Do not
