@@ -10,6 +10,7 @@
 ### AI
 
 - Once a Planetary Annihilation update supports it, the AI stops sending Legion land raid platoons after targets on the seabed just because one of their units can hit them
+- The AI now counts only land and air fabbers before it rushes an Orbital Launcher to move its commander off the planet
 
 ## v1.34.4 - 2026-12-04
 
