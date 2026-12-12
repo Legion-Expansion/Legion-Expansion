@@ -6,6 +6,7 @@
 
 - Peacekeeper and Patriot now stop as soon as they are ordered to
 - Torpedoes now target Stokes before other mobile units
+- Advanced Mass Extractor now matches the vanilla Advanced Metal Extractor: build cost reduced from 1800 to 1600, and metal production reduced from 18 to 14
 
 ### AI
 
