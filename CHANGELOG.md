@@ -7,6 +7,8 @@
 - Peacekeeper and Patriot now stop as soon as they are ordered to
 - Torpedoes now target Stokes before other mobile units
 - Advanced Mass Extractor now matches the vanilla Advanced Metal Extractor: build cost reduced from 1800 to 1600, and metal production reduced from 18 to 14
+- Mass Extractor and Advanced Mass Extractor sight radius reduced from 100 to 75, matching the vanilla extractors
+- Legion Commanders can now build the Advanced Mass Extractor
 
 ### AI
 
