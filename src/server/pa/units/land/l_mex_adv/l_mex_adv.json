@@ -56,13 +56,13 @@
         {
           "channel": "sight",
           "layer": "surface_and_air",
-          "radius": 100,
+          "radius": 75,
           "shape": "capsule"
         },
         {
           "channel": "sight",
           "layer": "underwater",
-          "radius": 100,
+          "radius": 75,
           "shape": "capsule"
         }
       ]
@@ -84,6 +84,7 @@
     "UNITTYPE_MetalProduction",
     "UNITTYPE_FabAdvBuild",
     "UNITTYPE_Economy",
+    "UNITTYPE_CmdBuild",
     "UNITTYPE_Custom1"
   ]
 }
