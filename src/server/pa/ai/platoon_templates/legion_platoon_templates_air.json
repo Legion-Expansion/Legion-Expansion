@@ -32,7 +32,7 @@
         {
           "min_count": 10,
           "max_count": 19,
-          "unit_types": "Air & Offense  - Fighter - MissileDefense - SelfDestruct - Titan"
+          "unit_types": "Air & Offense - Fighter - MissileDefense - SelfDestruct - Titan"
         },
         {
           "min_count": 0,
@@ -59,7 +59,7 @@
         {
           "min_count": 40,
           "max_count": -1,
-          "unit_types": "Air & Offense  - Fighter - MissileDefense - SelfDestruct - Titan"
+          "unit_types": "Air & Offense - Fighter - MissileDefense - SelfDestruct - Titan"
         },
         {
           "min_count": 0,
@@ -86,7 +86,7 @@
         {
           "min_count": 4,
           "max_count": 9,
-          "unit_types": "Air & Offense  - Fighter - MissileDefense - SelfDestruct - Titan"
+          "unit_types": "Air & Offense - Fighter - MissileDefense - SelfDestruct - Titan"
         },
         {
           "min_count": 0,
@@ -113,7 +113,7 @@
         {
           "min_count": 1,
           "max_count": 3,
-          "unit_types": "Air & Offense  - Fighter - MissileDefense - SelfDestruct - Titan"
+          "unit_types": "Air & Offense - Fighter - MissileDefense - SelfDestruct - Titan"
         },
         {
           "min_count": 0,
@@ -140,7 +140,7 @@
         {
           "min_count": 20,
           "max_count": 39,
-          "unit_types": "Air & Offense  - Fighter - MissileDefense - SelfDestruct - Titan"
+          "unit_types": "Air & Offense - Fighter - MissileDefense - SelfDestruct - Titan"
         },
         {
           "min_count": 0,

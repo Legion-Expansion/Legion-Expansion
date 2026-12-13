@@ -141,6 +141,64 @@
           "value": 50
         }
       }
+    },
+    {
+      "name": "Legion - Advanced Metal Extractor - cdr Desire",
+      "to_build": "LegionEcoAdvancedMetalExtractor",
+      "instance_count": 1,
+      "shared_instance_count": "AdvancedMetal",
+      "priority": 499,
+      "min_num_assisters": 2,
+      "max_num_assisters": 5,
+      "base_sort": "FromBuilder",
+      "builders": ["LegionCommander"],
+      "build_conditions": [
+        [
+          {
+            "test_type": "DesireMetal"
+          },
+          {
+            "test_type": "CanFindMetalSpotToBuildAdvanced",
+            "boolean": true
+          },
+          {
+            "test_type": "UnitCountOnPlanet",
+            "unit_type_string0": "(Fabber & Advanced) - Orbital",
+            "compare0": "<",
+            "value0": 1,
+            "boolean": true
+          }
+        ],
+        [
+          {
+            "test_type": "DesireMetal"
+          },
+          {
+            "test_type": "CanFindMetalSpotToBuildAdvanced",
+            "boolean": true
+          },
+          {
+            "test_type": "CanDeployNavalFromBase",
+            "boolean": true
+          },
+          {
+            "test_type": "UnitCountOnPlanet",
+            "unit_type_string0": "Fabber & Advanced & (Air | Naval)",
+            "compare0": "<",
+            "value0": 1,
+            "boolean": true
+          }
+        ]
+      ],
+      "placement_rules": {
+        "placement_type": "FromMainBaseCenter",
+        "threat": {
+          "influence_type": "AntiSurface",
+          "compare_type": "<",
+          "radius": 10,
+          "value": 50
+        }
+      }
     }
   ]
 }
