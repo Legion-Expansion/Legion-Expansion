@@ -13,6 +13,7 @@
 ### AI
 
 - Once a Planetary Annihilation update supports it, the AI stops sending Legion land raid platoons after targets on the seabed just because one of their units can hit them
+- The AI's Legion Commanders now build Advanced Mass Extractors
 
 ## v1.34.4 - 2026-12-04
 
