@@ -160,6 +160,33 @@
           {
             "test_type": "CanFindMetalSpotToBuildAdvanced",
             "boolean": true
+          },
+          {
+            "test_type": "UnitCountOnPlanet",
+            "unit_type_string0": "(Fabber & Advanced) - Orbital",
+            "compare0": "<",
+            "value0": 1,
+            "boolean": true
+          }
+        ],
+        [
+          {
+            "test_type": "DesireMetal"
+          },
+          {
+            "test_type": "CanFindMetalSpotToBuildAdvanced",
+            "boolean": true
+          },
+          {
+            "test_type": "CanDeployNavalFromBase",
+            "boolean": true
+          },
+          {
+            "test_type": "UnitCountOnPlanet",
+            "unit_type_string0": "Fabber & Advanced & (Air | Naval)",
+            "compare0": "<",
+            "value0": 1,
+            "boolean": true
           }
         ]
       ],
