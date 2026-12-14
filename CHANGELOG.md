@@ -12,9 +12,8 @@
 
 ### AI
 
-- Once a Planetary Annihilation update supports it, the AI stops sending Legion land raid platoons after targets on the seabed just because one of their units can hit them
-- The AI's Legion Commanders now build Advanced Mass Extractors while their planet has no advanced fabricator (on a base that can build naval units, no advanced air or naval fabricator)
-- The AI now counts only the fabbers that can build an Orbital Launcher before it rushes one
+- Stops sending Legion land raid platoons after targets on the seabed just because one of their units can hit them
+- Counts only the fabbers that can build an Orbital Launcher before it rushes one
 
 ## v1.34.4 - 2026-12-04
 
