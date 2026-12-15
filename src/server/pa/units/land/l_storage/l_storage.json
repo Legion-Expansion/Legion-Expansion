@@ -2,6 +2,14 @@
   "display_name": "!LOC:OmniSilo Storage Device",
   "description": "!LOC:Storage - Increases maximum energy and metal storage capacity. Explodes on death, damaging friend and foe.",
   "TEMP_texelinfo": 27.2827,
+  "alt_area_build_pattern": [
+    [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0
+    ]
+  ],
+  "alt_area_build_type": "Sphere",
   "area_build_type": "Line",
   "atrophy_cool_down": 15,
   "atrophy_rate": 8.33,

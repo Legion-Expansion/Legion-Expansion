@@ -2,6 +2,8 @@
   "display_name": "!LOC:Iron Dome",
   "description": "!LOC:Anti-Nuke Launcher - Space for four advanced anti-nuclear missile weapons.",
   "TEMP_texelinfo": 24,
+  "alt_area_build_separation": 80,
+  "alt_area_build_type": "Sphere",
   "area_build_separation": 100,
   "area_build_type": "Sphere",
   "atrophy_cool_down": 15,

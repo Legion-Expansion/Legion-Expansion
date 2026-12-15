@@ -9,11 +9,26 @@
 - Advanced Mass Extractor now matches the vanilla Advanced Metal Extractor: build cost reduced from 1800 to 1600, and metal production reduced from 18 to 14
 - Mass Extractor and Advanced Mass Extractor sight radius reduced from 100 to 75, matching the vanilla extractors
 - Legion Commanders can now build the Advanced Mass Extractor
+- Nova, Purger, and Miniman splash damage now falls off outside their full damage radius
+- Jackal, Scarab, and Arsonist area builds now use the vanilla turret spacing
+- Unfinished Rigs now decay at the same rate as the vanilla Jig
 
 ### AI
 
 - Stops sending Legion land raid platoons after targets on the seabed just because one of their units can hit them
 - Counts only the fabbers that can build an Orbital Launcher before it rushes one
+
+### Bugfix
+
+- Fabrication ships, Barnacles, and Piranhas no longer try to move through Clots
+- Praetorian can now reclaim underwater, on the seabed, and on cliffs
+- Jaeger can now use teleporters
+- Spectre no longer has an attack order
+- Fabrication Starship no longer has a use order
+- Legion Commanders now count as amphibious units
+- Legion Commanders now show their anti-air range, not their Uber Cannon range
+- Legion structures now have the alternative area build patterns of their vanilla equivalents
+- Advanced Fabrication Flyer's build arm now has the pitch range of the other advanced fabricators
 
 ## v1.34.4 - 2026-12-04
 
