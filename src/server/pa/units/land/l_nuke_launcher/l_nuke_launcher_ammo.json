@@ -36,6 +36,7 @@
   },
   "gravwell_velocity_multiplier": 10.0,
   "has_notifications": true,
+  "ignore_shields": true,
   "impact_decals": ["/pa/effects/specs/nuke_scorch_01.json"],
   "influence_radius": 3200,
   "initial_velocity": 40,
