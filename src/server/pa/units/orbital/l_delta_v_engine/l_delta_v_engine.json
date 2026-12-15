@@ -22,6 +22,11 @@
     "build_complete": {
       "audio_cue": "/SE/Build_Complete/delta_v"
     },
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 3.26,
+      "effect_spec": "/pa/effects/specs/capture_fx_structure.pfx"
+    },
     "died": {
       "audio_cue": "/SE/Death/delta_v",
       "effect_scale": 1.0,

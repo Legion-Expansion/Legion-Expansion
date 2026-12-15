@@ -32,6 +32,11 @@
     "ORDER_FireSecondaryWeapon"
   ],
   "events": {
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 0.81,
+      "effect_spec": "/pa/effects/specs/capture_fx.pfx"
+    },
     "died": {},
     "fired": {
       "audio_cue": "/SE/Weapons/bot/grenadier_fire",

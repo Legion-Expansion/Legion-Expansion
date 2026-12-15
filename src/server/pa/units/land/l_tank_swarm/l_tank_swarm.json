@@ -18,6 +18,11 @@
     "ORDER_Use"
   ],
   "events": {
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 0.75,
+      "effect_spec": "/pa/effects/specs/capture_fx.pfx"
+    },
     "died": {
       "effect_spec": "/pa/effects/specs/default_explosion_bot_t2.pfx"
     },

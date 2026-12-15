@@ -26,6 +26,11 @@
   },
   "energy_efficiency_requirement": 0.9,
   "events": {
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 2.37,
+      "effect_spec": "/pa/effects/specs/capture_fx.pfx"
+    },
     "died": {
       "effect_scale": 1.25
     },

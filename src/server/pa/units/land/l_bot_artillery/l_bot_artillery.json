@@ -32,6 +32,11 @@
     "ORDER_FireSecondaryWeapon"
   ],
   "events": {
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 1.2,
+      "effect_spec": "/pa/effects/specs/capture_fx.pfx"
+    },
     "fired": {
       "audio_cue": "/SE/Weapons/bot/grenadier_fire",
       "effect_spec": "/pa/units/land/l_bot_artillery/muzzle_flash.pfx socket_muzzle01 /pa/units/land/l_bot_artillery/muzzle_flash.pfx socket_muzzle02 /pa/units/land/l_bot_artillery/muzzle_flash.pfx socket_muzzle03"

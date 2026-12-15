@@ -19,6 +19,11 @@
   "build_metal_cost": 30,
   "command_caps": [],
   "events": {
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 0.4,
+      "effect_spec": "/pa/effects/specs/capture_fx.pfx"
+    },
     "died": {
       "audio_cue": "/SE/Death/swarm",
       "effect_scale": 1.0

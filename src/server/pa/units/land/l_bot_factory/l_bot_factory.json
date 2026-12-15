@@ -31,6 +31,13 @@
   "death": {
     "decals": ["/pa/effects/specs/scorch_c_01.json"]
   },
+  "events": {
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 1.79,
+      "effect_spec": "/pa/effects/specs/capture_fx_structure.pfx"
+    }
+  },
   "factory_cooldown_time": 3,
   "fx_offsets": [
     {

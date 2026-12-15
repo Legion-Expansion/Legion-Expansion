@@ -15,6 +15,11 @@
   "base_spec": "/pa/units/sea/base_ship/base_ship.json",
   "build_metal_cost": 650,
   "events": {
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 0.5,
+      "effect_spec": "/pa/effects/specs/capture_fx_naval.pfx"
+    },
     "died": {
       "audio_cue": "/SE/Death/Sea_sub",
       "effect_scale": 2.0,

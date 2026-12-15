@@ -25,6 +25,11 @@
   "base_spec": "/pa/units/land/base_bot/base_bot.json",
   "build_metal_cost": 1700,
   "events": {
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 1.2,
+      "effect_spec": "/pa/effects/specs/capture_fx.pfx"
+    },
     "died": {
       "effect_scale": 1.5
     },

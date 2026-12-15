@@ -19,6 +19,11 @@
     "build_complete": {
       "audio_cue": "/SE/Build_Complete/orbital"
     },
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 1.2,
+      "effect_spec": "/pa/effects/specs/capture_fx.pfx"
+    },
     "fired": {
       "audio_cue": "/SE/Weapons/orb/orb_fighter_fire",
       "effect_spec": "/pa/units/orbital/l_orbital_fighter/muzzle_flash.pfx socket_muzzle"

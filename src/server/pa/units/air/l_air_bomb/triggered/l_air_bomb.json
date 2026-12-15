@@ -27,6 +27,11 @@
     "ground_ammo_spec": "/pa/units/air/l_air_bomb/triggered/l_air_bomb_air_death.json"
   },
   "events": {
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 0.6,
+      "effect_spec": "/pa/effects/specs/capture_fx.pfx"
+    },
     "died": {
       "audio_cue": "/SE/Weapons/bot/spark_fire",
       "effect_scale": 1,

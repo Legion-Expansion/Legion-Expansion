@@ -18,6 +18,11 @@
   "base_spec": "/pa/units/sea/base_ship/base_ship.json",
   "build_metal_cost": 3750,
   "events": {
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 1.07,
+      "effect_spec": "/pa/effects/specs/capture_fx_naval.pfx"
+    },
     "fired0": {
       "audio_cue": "/SE/Weapons/structure/air_defense_fire",
       "effect_scale": 0.5,

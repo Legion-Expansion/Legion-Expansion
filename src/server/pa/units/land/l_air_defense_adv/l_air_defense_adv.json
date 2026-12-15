@@ -14,6 +14,11 @@
     "build_complete": {
       "audio_cue": "/SE/Build_Complete/structure_small"
     },
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 0.72,
+      "effect_spec": "/pa/effects/specs/capture_fx_structure.pfx"
+    },
     "died": {
       "audio_cue": "/SE/Death/structure_small",
       "effect_scale": 0.5

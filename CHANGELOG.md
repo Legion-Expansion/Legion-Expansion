@@ -5,7 +5,7 @@
 ### General
 
 - Legion Commanders, Praetorian, Guardian, and Remora can now capture enemy and neutral units, with the capture arms of the vanilla Commander, Colonel, Stitch, and Mend. They cannot capture non-Legion factories or fabricators, except combat fabricators
-- Praetorian, Guardian, Remora, and Spoiler now show the vanilla capture effect while they are being captured
+- All Legion units now show the vanilla capture effect when they are captured
 - Spoilers now lose capture progress at the same rate as the vanilla Land Mine
 
 ### Balance

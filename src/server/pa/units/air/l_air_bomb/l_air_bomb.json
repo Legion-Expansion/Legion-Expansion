@@ -30,6 +30,11 @@
     "ORDER_FireSecondaryWeapon"
   ],
   "events": {
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 0.6,
+      "effect_spec": "/pa/effects/specs/capture_fx.pfx"
+    },
     "fired": {
       "effect_spec": "/pa/units/air/l_air_bomb/l_air_bomb_fire.pfx bone_root"
     }
