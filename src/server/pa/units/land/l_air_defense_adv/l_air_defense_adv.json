@@ -4,7 +4,7 @@
   "TEMP_texelinfo": 21.7624,
   "alt_area_build_separation": 58,
   "alt_area_build_type": "Sphere",
-  "area_build_separation": 18,
+  "area_build_separation": 72,
   "atrophy_cool_down": 15,
   "atrophy_rate": 26.66667,
   "base_spec": "/pa/units/land/base_structure/base_structure.json",
