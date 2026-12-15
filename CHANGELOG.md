@@ -21,7 +21,7 @@
 
 - Fabrication ships, Barnacles, and Piranhas no longer try to move through Clots
 - Praetorian can now reclaim underwater, on the seabed, and on cliffs
-- Jaeger can now use teleporters
+- Jaeger now has the use order
 - Spectre no longer has an attack order
 - Fabrication Starship no longer has a use order
 - Legion Commanders now count as amphibious units
