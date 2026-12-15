@@ -2,6 +2,8 @@
   "display_name": "!LOC:Supernova",
   "description": "!LOC:Nuclear Missile Launcher - Builds and launches unlimited range, large splash damage, nuclear missiles. Can fire at other planets.",
   "TEMP_texelinfo": 30,
+  "alt_area_build_type": "Sphere",
+  "alt_area_max_radius": 100,
   "atrophy_cool_down": 15,
   "atrophy_rate": 240,
   "audio": {

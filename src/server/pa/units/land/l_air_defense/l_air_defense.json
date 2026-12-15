@@ -2,6 +2,8 @@
   "display_name": "!LOC:Shredder",
   "description": "!LOC:Anti-Air Turret - Equipped with homing tracer rounds. Only attacks air targets.",
   "TEMP_texelinfo": 21.7004,
+  "alt_area_build_separation": 50,
+  "alt_area_build_type": "Sphere",
   "area_build_separation": 18,
   "atrophy_cool_down": 15,
   "atrophy_rate": 5,

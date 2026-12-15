@@ -2,6 +2,14 @@
   "display_name": "!LOC:Theodor",
   "description": "!LOC:Artillery - Medium range. Attacks land, sea, seabed and underwater targets.",
   "TEMP_texelinfo": 22.48734,
+  "alt_area_build_pattern": [
+    [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0
+    ]
+  ],
+  "alt_area_build_type": "Sphere",
   "atrophy_cool_down": 15,
   "atrophy_rate": 25,
   "audio": {
