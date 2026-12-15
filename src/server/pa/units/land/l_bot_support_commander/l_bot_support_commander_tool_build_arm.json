@@ -11,7 +11,13 @@
   "max_range": 45,
   "pitch_range": 90,
   "pitch_rate": 90,
-  "reclaim_layers": ["WL_AnyHorizontalGroundOrWaterSurface", "WL_Air"],
+  "reclaim_layers": [
+    "WL_AnyHorizontalGroundOrWaterSurface",
+    "WL_Air",
+    "WL_Seafloor",
+    "WL_LandVertical",
+    "WL_Underwater"
+  ],
   "reclaim_types": ["Unit", "Wreckage", "Feature"],
   "tool_type": "TOOL_BuildArm",
   "yaw_range": 180,
