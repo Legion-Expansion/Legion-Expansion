@@ -28,6 +28,11 @@
   ],
   "command_caps": ["ORDER_FactoryBuild"],
   "events": {
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 0.97,
+      "effect_spec": "/pa/effects/specs/capture_fx_structure.pfx"
+    },
     "fired": {
       "audio_cue": "/SE/Weapons/structure/anti_nuke_launcher_fire"
     }

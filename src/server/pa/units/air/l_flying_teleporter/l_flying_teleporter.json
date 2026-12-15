@@ -24,6 +24,11 @@
     "build_complete": {
       "audio_cue": "/SE/Build_Complete/orbital"
     },
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 4.0,
+      "effect_spec": "/pa/effects/specs/capture_fx.pfx"
+    },
     "died": {
       "audio_cue": "/SE/Death/orbital",
       "effect_scale": 1,

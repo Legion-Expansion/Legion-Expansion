@@ -43,6 +43,11 @@
     "build_complete": {
       "audio_cue": "/SE/Build_Complete/fab"
     },
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 0.71,
+      "effect_spec": "/pa/effects/specs/capture_fx.pfx"
+    },
     "died": {
       "effect_scale": 1.75
     }

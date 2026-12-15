@@ -28,6 +28,11 @@
     "build_complete": {
       "audio_cue": "/SE/Build_Complete/orbital"
     },
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 5.0,
+      "effect_spec": "/pa/effects/specs/capture_fx.pfx"
+    },
     "died": {
       "effect_spec": "/pa/units/orbital/titan_orbital/titan_orbital_death.pfx"
     },

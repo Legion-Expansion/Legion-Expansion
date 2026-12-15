@@ -34,6 +34,11 @@
     "build_complete": {
       "audio_cue": "/SE/Build_Complete/sea"
     },
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 3.5,
+      "effect_spec": "/pa/effects/specs/capture_fx_structure.pfx"
+    },
     "died": {
       "audio_cue": "/SE/Death/Sea_large",
       "effect_scale": 2.5

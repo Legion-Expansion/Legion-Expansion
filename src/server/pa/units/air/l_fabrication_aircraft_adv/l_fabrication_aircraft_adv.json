@@ -42,6 +42,11 @@
   "events": {
     "build_complete": {
       "audio_cue": "/SE/Build_Complete/fab"
+    },
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 1.05,
+      "effect_spec": "/pa/effects/specs/capture_fx.pfx"
     }
   },
   "fx_offsets": [

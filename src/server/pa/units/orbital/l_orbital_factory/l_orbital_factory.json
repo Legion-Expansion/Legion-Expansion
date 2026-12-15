@@ -29,6 +29,11 @@
   ],
   "enable_orbital_shell": true,
   "events": {
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 2.25,
+      "effect_spec": "/pa/effects/specs/capture_fx_structure.pfx"
+    },
     "died": {
       "audio_cue": "/SE/Death/orbital",
       "effect_spec": "/pa/effects/specs/default_building_explosion_large.pfx"

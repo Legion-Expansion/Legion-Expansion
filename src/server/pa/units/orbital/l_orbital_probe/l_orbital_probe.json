@@ -15,6 +15,11 @@
     "build_complete": {
       "audio_cue": "/SE/Build_Complete/orbital"
     },
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 2.14,
+      "effect_spec": "/pa/effects/specs/capture_fx.pfx"
+    },
     "fired0": {
       "audio_cue": "/SE/Weapons/orb/orb_fighter_fire",
       "effect_scale": 0.4,

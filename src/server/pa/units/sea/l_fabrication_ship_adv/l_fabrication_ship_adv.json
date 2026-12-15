@@ -39,6 +39,11 @@
     "build_complete": {
       "audio_cue": "/SE/Build_Complete/fab"
     },
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 0.51,
+      "effect_spec": "/pa/effects/specs/capture_fx_naval.pfx"
+    },
     "died": {
       "effect_spec": "/pa/effects/specs/default_explosion.pfx"
     }

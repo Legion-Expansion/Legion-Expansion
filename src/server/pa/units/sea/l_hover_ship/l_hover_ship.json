@@ -23,6 +23,11 @@
     "ORDER_Use"
   ],
   "events": {
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 0.9,
+      "effect_spec": "/pa/effects/specs/capture_fx_naval.pfx"
+    },
     "died": {
       "audio_cue": "/SE/Death/Sea_large",
       "effect_scale": 1.2,

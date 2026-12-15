@@ -26,6 +26,11 @@
     "build_complete": {
       "audio_cue": "/SE/Build_Complete/Titan_Complete"
     },
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 5.0,
+      "effect_spec": "/pa/effects/specs/capture_fx.pfx"
+    },
     "died": {
       "audio_cue": "",
       "effect_scale": 1.0,

@@ -25,6 +25,11 @@
   "base_spec": "/pa/units/land/base_vehicle/base_vehicle.json",
   "build_metal_cost": 1200,
   "events": {
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 0.8,
+      "effect_spec": "/pa/effects/specs/capture_fx.pfx"
+    },
     "fired": {
       "audio_cue": "/SE/Weapons/veh/tank_hover_fire",
       "effect_spec": "/pa/effects/specs/tank_muzzle_flash.pfx socket_muzzleRight01 /pa/effects/specs/tank_muzzle_flash.pfx socket_muzzleRight02 /pa/effects/specs/tank_muzzle_flash.pfx socket_muzzleRight03 /pa/units/land/l_hover_tank_adv/launch_smoke.pfx socket_muzzleRight02 /pa/units/land/l_hover_tank_adv/launch_smoke.pfx socket_muzzleLeft02 /pa/effects/specs/tank_muzzle_flash.pfx socket_muzzleLeft01 /pa/effects/specs/tank_muzzle_flash.pfx socket_muzzleLeft02 /pa/effects/specs/tank_muzzle_flash.pfx socket_muzzleLeft03"

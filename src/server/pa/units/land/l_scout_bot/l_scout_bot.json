@@ -35,6 +35,11 @@
     "decals": []
   },
   "events": {
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 0.4,
+      "effect_spec": "/pa/effects/specs/capture_fx.pfx"
+    },
     "died": {},
     "fired": {
       "audio_cue": "/SE/Weapons/bot/assault_fire",
