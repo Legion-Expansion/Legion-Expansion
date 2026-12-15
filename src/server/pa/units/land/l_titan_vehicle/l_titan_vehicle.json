@@ -80,7 +80,7 @@
   "has_death_effects": true,
   "headlights": [
     {
-      "bone": "bone_spine",
+      "bone": "bone_root",
       "color": [1.0, 1.0, 1.0],
       "far_distance": 45.0,
       "gobo": "/pa/effects/textures/gobo/spotlight_gobo.papa",
@@ -93,7 +93,7 @@
       "shadow_resolution": 128
     },
     {
-      "bone": "bone_spine",
+      "bone": "bone_root",
       "color": [1.0, 1.0, 1.0],
       "far_distance": 45.0,
       "gobo": "/pa/effects/textures/gobo/spotlight_gobo.papa",
@@ -150,14 +150,14 @@
       "radius": 2.0
     },
     {
-      "bone": "bone_main_turret",
+      "bone": "bone_turret",
       "color": [1.0, 1.0, 1.0],
       "intensity": 5.0,
       "offset": [5.509, -5.127, 2.932],
       "radius": 3.0
     },
     {
-      "bone": "bone_main_turret",
+      "bone": "bone_turret",
       "color": [1.0, 1.0, 1.0],
       "intensity": 5.0,
       "offset": [-5.509, -5.127, 2.932],

@@ -35,6 +35,7 @@
 - Legion Commanders now show their anti-air range, not their Uber Cannon range
 - Legion structures now have the alternative area build patterns of their vanilla equivalents
 - Advanced Fabrication Flyer's build arm now has the pitch range of the other advanced fabricators
+- Odin now shows its whole death explosion, and the two lights on its main turret
 - Odin's right anti-air turret now shows its muzzle flash
 
 ## v1.34.4 - 2026-12-04
