@@ -87,7 +87,7 @@
     }
   ],
   "guard_layer": "WL_LandHorizontal",
-  "max_health": 160,
+  "max_health": 165,
   "mesh_bounds": [10.5, 7.52258, 3.9],
   "model": {
     "animations": {
