@@ -14,7 +14,7 @@
                 {
                   "parameters": {
                     "attached": true,
-                    "bone": "bone_main_turret",
+                    "bone": "bone_turret",
                     "bone_offset": [0, 0, 0],
                     "death_effect": true,
                     "effect_scale": 1.0,
@@ -62,7 +62,7 @@
                 {
                   "parameters": {
                     "attached": true,
-                    "bone": "bone_left_turret",
+                    "bone": "bone_turretLeft",
                     "bone_offset": [2, -0.68, 0.88],
                     "death_effect": true,
                     "effect_scale": 1.2,
@@ -74,7 +74,7 @@
                 {
                   "parameters": {
                     "attached": true,
-                    "bone": "bone_main_turret",
+                    "bone": "bone_turret",
                     "bone_offset": [2.63, 0.96, 4.33],
                     "death_effect": true,
                     "effect_scale": 1.4,
@@ -110,7 +110,7 @@
                 {
                   "parameters": {
                     "attached": false,
-                    "bone": "bone_main_turret",
+                    "bone": "bone_turret",
                     "bone_offset": [0, 0, 0],
                     "effect_scale": 1.0,
                     "spec": "/pa/units/land/titan_vehicle/titan_vehicle_death_fall.pfx"
