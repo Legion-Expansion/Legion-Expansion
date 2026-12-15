@@ -67,6 +67,10 @@
           "stamp_type": "wall"
         },
         {
+          "move_type": "water-hover",
+          "stamp_type": "wall"
+        },
+        {
           "move_type": "hover-large",
           "stamp_type": "wall"
         },
