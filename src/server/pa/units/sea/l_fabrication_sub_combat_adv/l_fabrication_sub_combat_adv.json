@@ -1,6 +1,6 @@
 {
   "display_name": "!LOC:Remora",
-  "description": "!LOC:Combat Builder - Builds mines, shields and turrets. Detects mines. Repairs friendly units. Can't help build other structures.",
+  "description": "!LOC:Combat Builder - Builds mines, shields and turrets. Detects mines. Repairs friendly units. Can't help build other structures. Captures enemies and neutrals.",
   "TEMP_texelinfo": 20,
   "attachable": {
     "offsets": {
@@ -33,11 +33,17 @@
     "ORDER_Build",
     "ORDER_Reclaim",
     "ORDER_Repair",
-    "ORDER_Assist"
+    "ORDER_Assist",
+    "ORDER_Capture"
   ],
   "events": {
     "build_complete": {
       "audio_cue": "/SE/Build_Complete/fab"
+    },
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 0.8,
+      "effect_spec": "/pa/effects/specs/capture_fx_naval.pfx"
     },
     "died": {
       "effect_spec": "/pa/effects/specs/default_explosion.pfx"
@@ -57,6 +63,16 @@
     {
       "filename": "/pa/units/sea/nuclear_sub/nuclear_sub_wake.pfx",
       "type": "moving_forward"
+    },
+    {
+      "bone": "socket_latheLeft",
+      "filename": "/pa/effects/specs/capture_spray.pfx",
+      "type": "capture"
+    },
+    {
+      "bone": "socket_latheRight",
+      "filename": "/pa/effects/specs/capture_spray.pfx",
+      "type": "capture"
     }
   ],
   "max_health": 800,
@@ -109,6 +125,13 @@
     {
       "aim_bone": "bone_turret",
       "spec_id": "/pa/units/sea/l_fabrication_sub_combat_adv/l_fabrication_sub_combat_adv_build_arm.json"
+    },
+    {
+      "aim_bone": "bone_turret",
+      "fire_event": "Fired3",
+      "record_index": 0,
+      "show_range": true,
+      "spec_id": "/pa/units/sea/l_fabrication_sub_combat_adv/l_fabrication_sub_combat_adv_tool_capture.json"
     }
   ],
   "transportable": {
