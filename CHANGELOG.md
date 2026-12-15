@@ -11,6 +11,7 @@
 - Legion Commanders can now build the Advanced Mass Extractor
 - Jackal, Scarab, Arsonist, Shredder, and Archer area builds now use the vanilla turret spacing
 - Unfinished Rigs now decay at the same rate as the vanilla Jig
+- Fabricator health increased: Fabrication Walker from 65 to 100, Armour Fabricator from 185 to 200, Advanced Fabrication Walker from 150 to 200, Advanced Fabrication Flyer from 160 to 165, and Advanced Armour Fabricator from 500 to 535
 
 ### AI
 
