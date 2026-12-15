@@ -10,7 +10,7 @@
 - Mass Extractor and Advanced Mass Extractor sight radius reduced from 100 to 75, matching the vanilla extractors
 - Legion Commanders can now build the Advanced Mass Extractor
 - Nova, Purger, and Miniman splash damage now falls off outside their full damage radius
-- Jackal, Scarab, and Arsonist area builds now use the vanilla turret spacing
+- Jackal, Scarab, Arsonist, Shredder, and Archer area builds now use the vanilla turret spacing
 - Unfinished Rigs now decay at the same rate as the vanilla Jig
 
 ### AI
