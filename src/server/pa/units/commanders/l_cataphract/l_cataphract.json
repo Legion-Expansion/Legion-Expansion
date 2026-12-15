@@ -26,6 +26,11 @@
       "bone": "socket_leftMuzzle",
       "filename": "/pa/effects/specs/legion_fab_spray.pfx",
       "type": "build"
+    },
+    {
+      "bone": "socket_rightMuzzle",
+      "filename": "/pa/effects/specs/capture_spray.pfx",
+      "type": "capture"
     }
   ],
   "headlights": [
@@ -106,6 +111,13 @@
       "primary_weapon": false,
       "show_range": false,
       "spec_id": "/pa/units/commanders/base_commander/base_commander_tool_torpedo_weapon.json"
+    },
+    {
+      "spec_id": "/pa/units/commanders/l_base/l_base_tool_capture.json",
+      "fire_event": "Fired3",
+      "aim_bone": "bone_turret",
+      "record_index": 0,
+      "show_range": true
     }
   ]
 }
