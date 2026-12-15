@@ -112,7 +112,6 @@
   },
   "navigation": {
     "acceleration": 8,
-    "aggressive_behaviour": "point",
     "brake": 6,
     "move_speed": 16,
     "park_stamp_cost": 20,
