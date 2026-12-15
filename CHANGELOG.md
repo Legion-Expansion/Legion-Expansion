@@ -20,7 +20,7 @@
 
 ### Bugfix
 
-- Ships no longer try to move through Clots
+- Fabrication ships, Barnacles, and Piranhas no longer try to move through Clots
 - Praetorian can now reclaim underwater, on the seabed, and on cliffs
 - Jaeger can now use teleporters
 - Spectre no longer has an attack order
