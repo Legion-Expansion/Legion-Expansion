@@ -131,7 +131,6 @@
     {
       "aim_bone": "bone_turret",
       "fire_event": "Fired3",
-      "record_index": 0,
       "show_range": true,
       "spec_id": "/pa/units/land/l_bot_support_commander/l_bot_support_commander_tool_capture.json"
     }
