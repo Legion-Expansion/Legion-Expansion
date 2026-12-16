@@ -116,6 +116,7 @@
       "spec_id": "/pa/units/commanders/l_base/l_base_tool_capture.json",
       "fire_event": "Fired3",
       "aim_bone": "bone_turret",
+      "record_index": 0,
       "show_range": true
     }
   ]
