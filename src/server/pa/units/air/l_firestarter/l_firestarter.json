@@ -25,6 +25,11 @@
     "ORDER_Use"
   ],
   "events": {
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 1.5,
+      "effect_spec": "/pa/effects/specs/capture_fx.pfx"
+    },
     "died": {
       "effect_scale": 0.85,
       "effect_spec": "/pa/units/air/base_flyer/base_flyer_death_t2.pfx"

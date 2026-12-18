@@ -2,6 +2,9 @@
   "display_name": "!LOC:Spoiler",
   "description": "!LOC:Land Mine - Sprays shrapnel then explodes after four seconds. Can be detonated manually using alt fire. Invisible to most units.",
   "TEMP_texelinfo": 14.1685,
+  "alt_area_build_separation": 1,
+  "alt_area_build_type": "Sphere",
+  "alt_area_max_radius": 150,
   "area_build_pattern": [
     [
       0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
@@ -12,10 +15,17 @@
   "area_build_separation": 1,
   "area_build_type": "Sphere",
   "build_metal_cost": 20,
+  "capture_decay_delay": 1.0,
+  "capture_decay_rate": 0.05,
   "command_caps": ["ORDER_Attack"],
   "events": {
     "build_complete": {
       "audio_cue": "/SE/Build_Complete/barrier"
+    },
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 0.4,
+      "effect_spec": "/pa/effects/specs/capture_fx_structure.pfx"
     },
     "died": {
       "audio_cue": "/SE/Death/barrier",

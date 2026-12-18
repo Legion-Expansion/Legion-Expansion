@@ -42,6 +42,11 @@
   "events": {
     "build_complete": {
       "audio_cue": "/SE/Build_Complete/fab"
+    },
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 1.05,
+      "effect_spec": "/pa/effects/specs/capture_fx.pfx"
     }
   },
   "fx_offsets": [
@@ -87,7 +92,7 @@
     }
   ],
   "guard_layer": "WL_LandHorizontal",
-  "max_health": 160,
+  "max_health": 165,
   "mesh_bounds": [10.5, 7.52258, 3.9],
   "model": {
     "animations": {

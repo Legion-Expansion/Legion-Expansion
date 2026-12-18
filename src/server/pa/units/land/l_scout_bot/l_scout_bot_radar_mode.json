@@ -35,6 +35,11 @@
     "build_complete": {
       "audio_cue": "/SE/Build_Complete/radar"
     },
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 0.4,
+      "effect_spec": "/pa/effects/specs/capture_fx_structure.pfx"
+    },
     "destroyed": null,
     "died": {
       "audio_cue": "/SE/Death/Bot",

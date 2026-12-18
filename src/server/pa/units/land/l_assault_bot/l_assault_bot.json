@@ -16,6 +16,11 @@
   "base_spec": "/pa/units/land/base_bot/base_bot.json",
   "build_metal_cost": 75,
   "events": {
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 0.4,
+      "effect_spec": "/pa/effects/specs/capture_fx.pfx"
+    },
     "fired": {
       "audio_cue": "/SE/Weapons/bot/assault_fire",
       "effect_spec": "/pa/effects/specs/default_small_muzzle_flash.pfx socket_muzzle"
@@ -37,7 +42,7 @@
   },
   "navigation": {
     "acceleration": 50,
-    "brake": 50,
+    "brake": -1,
     "group_preference": "front",
     "move_speed": 15,
     "turn_speed": 720,

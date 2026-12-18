@@ -26,6 +26,11 @@
   ],
   "enable_orbital_shell": true,
   "events": {
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 2.5,
+      "effect_spec": "/pa/effects/specs/capture_fx_structure.pfx"
+    },
     "died": {
       "effect_scale": 1.0,
       "effect_spec": "/pa/effects/specs/default_building_explosion_large.pfx"

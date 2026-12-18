@@ -24,6 +24,11 @@
   "base_spec": "/pa/units/land/base_vehicle/base_vehicle.json",
   "build_metal_cost": 1200,
   "events": {
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 1.24,
+      "effect_spec": "/pa/effects/specs/capture_fx.pfx"
+    },
     "fired": {
       "audio_cue": "/SE/Weapons/veh/tank_T2_leveler",
       "effect_spec": "/pa/units/land/l_sniper_tank/muzzle_flash.pfx socket_muzzle /pa/units/land/l_sniper_tank/artillery_muzzle_ground.pfx bone_root /pa/effects/specs/default_muzzle_flash.pfx bone_effect"

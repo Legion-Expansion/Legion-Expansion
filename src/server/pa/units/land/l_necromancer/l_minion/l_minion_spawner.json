@@ -12,6 +12,11 @@
     "build_complete": {
       "audio_cue": "/SE/Build_Complete/air"
     },
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 0.4,
+      "effect_spec": "/pa/effects/specs/capture_fx.pfx"
+    },
     "died": {
       "audio_cue": "/SE/Death/Bot_bomb",
       "effect_scale": 1.0,

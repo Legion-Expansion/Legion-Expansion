@@ -2,6 +2,14 @@
   "display_name": "!LOC:Gustav",
   "description": "!LOC:Advanced Artillery - Very accurate. High splash damage. Attacks land, sea, seabed and underwater targets.",
   "TEMP_texelinfo": 24.1279,
+  "alt_area_build_pattern": [
+    [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0
+    ]
+  ],
+  "alt_area_build_type": "Sphere",
   "atrophy_cool_down": 15,
   "atrophy_rate": 240,
   "audio": {
@@ -15,6 +23,11 @@
   "events": {
     "build_complete": {
       "audio_cue": "/SE/Build_Complete/structure_small"
+    },
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 1.2,
+      "effect_spec": "/pa/effects/specs/capture_fx_structure.pfx"
     },
     "died": {
       "audio_cue": "/SE/Death/structure_small",

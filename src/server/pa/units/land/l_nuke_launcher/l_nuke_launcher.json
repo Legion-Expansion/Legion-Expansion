@@ -2,6 +2,8 @@
   "display_name": "!LOC:Supernova",
   "description": "!LOC:Nuclear Missile Launcher - Builds and launches unlimited range, large splash damage, nuclear missiles. Can fire at other planets.",
   "TEMP_texelinfo": 30,
+  "alt_area_build_type": "Sphere",
+  "alt_area_max_radius": 100,
   "atrophy_cool_down": 15,
   "atrophy_rate": 240,
   "audio": {
@@ -24,6 +26,11 @@
   ],
   "command_caps": ["ORDER_FactoryBuild", "ORDER_Attack"],
   "events": {
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 1.73,
+      "effect_spec": "/pa/effects/specs/capture_fx_structure.pfx"
+    },
     "fired": {
       "audio_cue": "/SE/Weapons/structure/nuke_launcher_fire",
       "effect_spec": "/pa/units/land/l_nuke_launcher/l_nuke_launcher_launch.pfx"

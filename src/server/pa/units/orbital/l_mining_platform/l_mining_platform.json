@@ -5,7 +5,7 @@
   "area_build_separation": 100,
   "area_build_type": "Sphere",
   "atrophy_cool_down": 15.0,
-  "atrophy_rate": 60.0,
+  "atrophy_rate": 50.0,
   "audio": {
     "loops": {
       "enabled": {
@@ -25,6 +25,11 @@
   "events": {
     "build_complete": {
       "audio_cue": "/SE/Build_Complete/orbital_platform"
+    },
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 5.0,
+      "effect_spec": "/pa/effects/specs/capture_fx_structure.pfx"
     },
     "died": {
       "audio_cue": "/SE/Death/orbital",

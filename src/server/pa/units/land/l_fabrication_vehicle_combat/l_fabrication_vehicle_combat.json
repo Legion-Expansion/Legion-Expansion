@@ -1,6 +1,6 @@
 {
   "display_name": "!LOC:Guardian",
-  "description": "!LOC:Combat Builder - Builds mines, radar and teleporters. Detects mines. Repairs friendly units. Can't help build other structures.",
+  "description": "!LOC:Combat Builder - Builds mines, radar and teleporters. Detects mines. Repairs friendly units. Can't help build other structures. Captures enemies and neutrals.",
   "TEMP_texelinfo": 6.20134,
   "attachable": {
     "offsets": {
@@ -37,11 +37,17 @@
     "ORDER_Reclaim",
     "ORDER_Repair",
     "ORDER_Assist",
-    "ORDER_Use"
+    "ORDER_Use",
+    "ORDER_Capture"
   ],
   "events": {
     "build_complete": {
       "audio_cue": "/SE/Build_Complete/fab"
+    },
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 0.48,
+      "effect_spec": "/pa/effects/specs/capture_fx.pfx"
     },
     "died": {
       "effect_scale": 1.5
@@ -52,6 +58,11 @@
       "bone": "socket_muzzle",
       "filename": "/pa/effects/specs/legion_fab_spray.pfx",
       "type": "build"
+    },
+    {
+      "bone": "socket_muzzle",
+      "filename": "/pa/effects/specs/capture_spray.pfx",
+      "type": "capture"
     }
   ],
   "guard_layer": "WL_LandHorizontal",
@@ -113,6 +124,13 @@
     {
       "aim_bone": "bone_root",
       "spec_id": "/pa/units/land/l_fabrication_vehicle_combat/l_fabrication_vehicle_combat_build_arm.json"
+    },
+    {
+      "aim_bone": "bone_turret",
+      "fire_event": "Fired3",
+      "record_index": 0,
+      "show_range": true,
+      "spec_id": "/pa/units/land/l_fabrication_vehicle_combat/l_fabrication_vehicle_combat_tool_capture.json"
     }
   ],
   "transportable": {

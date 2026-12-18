@@ -1,6 +1,6 @@
 {
   "display_name": "!LOC:Praetorian",
-  "description": "!LOC:Auxiliary Commander - Can build advanced structures. Heavily armored. High damage. Attacks any targets except orbital.",
+  "description": "!LOC:Auxiliary Commander - Can build advanced structures. Heavily armored. High damage. Attacks any targets except orbital. Captures enemies and neutrals.",
   "TEMP_texelinfo": 25,
   "armor_type": "AT_Commander",
   "attachable": {
@@ -39,9 +39,15 @@
     "ORDER_Reclaim",
     "ORDER_Repair",
     "ORDER_Assist",
-    "ORDER_Use"
+    "ORDER_Use",
+    "ORDER_Capture"
   ],
   "events": {
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 1.44,
+      "effect_spec": "/pa/effects/specs/capture_fx.pfx"
+    },
     "died": {
       "effect_scale": 1.7,
       "effect_spec": "/pa/effects/specs/default_explosion_bot_t2.pfx"
@@ -56,6 +62,11 @@
       "bone": "socket_laser",
       "filename": "/pa/effects/specs/legion_fab_spray.pfx",
       "type": "build"
+    },
+    {
+      "bone": "socket_muzzle001",
+      "filename": "/pa/effects/specs/capture_spray.pfx",
+      "type": "capture"
     }
   ],
   "max_health": 8000,
@@ -116,6 +127,12 @@
       "primary_weapon": true,
       "projectiles_per_fire": 1,
       "spec_id": "/pa/units/land/l_bot_support_commander/l_bot_support_commander_tool_weapon.json"
+    },
+    {
+      "aim_bone": "bone_turret",
+      "fire_event": "Fired3",
+      "show_range": true,
+      "spec_id": "/pa/units/land/l_bot_support_commander/l_bot_support_commander_tool_capture.json"
     }
   ],
   "transportable": {

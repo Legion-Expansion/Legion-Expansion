@@ -15,7 +15,19 @@
   },
   "base_spec": "/pa/units/sea/base_ship/base_ship.json",
   "build_metal_cost": 1700,
+  "command_caps": [
+    "ORDER_Move",
+    "ORDER_Patrol",
+    "ORDER_Attack",
+    "ORDER_Assist",
+    "ORDER_Use"
+  ],
   "events": {
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 0.9,
+      "effect_spec": "/pa/effects/specs/capture_fx_naval.pfx"
+    },
     "died": {
       "audio_cue": "/SE/Death/Sea_large",
       "effect_scale": 1.2,
@@ -105,7 +117,6 @@
   },
   "navigation": {
     "acceleration": 8,
-    "aggressive_behaviour": "point",
     "brake": 6,
     "move_speed": 16,
     "park_stamp_cost": 20,

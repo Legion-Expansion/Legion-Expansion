@@ -46,6 +46,11 @@
     "build_complete": {
       "audio_cue": "/SE/Build_Complete/fab"
     },
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 0.4,
+      "effect_spec": "/pa/effects/specs/capture_fx.pfx"
+    },
     "died": {
       "effect_scale": 0.8
     }
@@ -63,7 +68,7 @@
     }
   ],
   "guard_layer": "WL_LandHorizontal",
-  "max_health": 150,
+  "max_health": 200,
   "mesh_bounds": [4, 2, 5],
   "model": {
     "animations": {

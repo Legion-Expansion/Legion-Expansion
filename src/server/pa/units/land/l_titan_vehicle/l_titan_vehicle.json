@@ -42,6 +42,11 @@
     "build_complete": {
       "audio_cue": "/SE/Build_Complete/Titan_Complete"
     },
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 4.2,
+      "effect_spec": "/pa/effects/specs/capture_fx.pfx"
+    },
     "died": {
       "audio_cue": "",
       "effect_scale": 1.0,
@@ -61,7 +66,7 @@
     },
     "fired2": {
       "audio_cue": "/SE/Weapons/sea/destroyer_fire",
-      "effect_spec": "/pa/effects/specs/tank_muzzle_flash.pfx socket_nuzzleRight001 /pa/effects/specs/small_gun_smoke.pfx socket_muzzleRight001 /pa/effects/specs/tank_muzzle_flash.pfx socket_nuzzleRight002 /pa/effects/specs/small_gun_smoke.pfx socket_muzzleRight002"
+      "effect_spec": "/pa/effects/specs/tank_muzzle_flash.pfx socket_muzzleRight001 /pa/effects/specs/small_gun_smoke.pfx socket_muzzleRight001 /pa/effects/specs/tank_muzzle_flash.pfx socket_muzzleRight002 /pa/effects/specs/small_gun_smoke.pfx socket_muzzleRight002"
     }
   },
   "fx_offsets": [
@@ -75,7 +80,7 @@
   "has_death_effects": true,
   "headlights": [
     {
-      "bone": "bone_spine",
+      "bone": "bone_root",
       "color": [1.0, 1.0, 1.0],
       "far_distance": 45.0,
       "gobo": "/pa/effects/textures/gobo/spotlight_gobo.papa",
@@ -88,7 +93,7 @@
       "shadow_resolution": 128
     },
     {
-      "bone": "bone_spine",
+      "bone": "bone_root",
       "color": [1.0, 1.0, 1.0],
       "far_distance": 45.0,
       "gobo": "/pa/effects/textures/gobo/spotlight_gobo.papa",
@@ -145,14 +150,14 @@
       "radius": 2.0
     },
     {
-      "bone": "bone_main_turret",
+      "bone": "bone_turret",
       "color": [1.0, 1.0, 1.0],
       "intensity": 5.0,
       "offset": [5.509, -5.127, 2.932],
       "radius": 3.0
     },
     {
-      "bone": "bone_main_turret",
+      "bone": "bone_turret",
       "color": [1.0, 1.0, 1.0],
       "intensity": 5.0,
       "offset": [-5.509, -5.127, 2.932],

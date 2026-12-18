@@ -2,7 +2,9 @@
   "display_name": "!LOC:Jackal",
   "description": "!LOC:Light Turret - Rapid fire. Attacks land, sea and seabed targets.",
   "TEMP_texelinfo": 15.2314,
-  "area_build_separation": 18,
+  "alt_area_build_separation": 18,
+  "alt_area_build_type": "Line",
+  "area_build_separation": 36,
   "atrophy_cool_down": 15,
   "atrophy_rate": 3.33,
   "base_spec": "/pa/units/land/base_structure/base_structure.json",
@@ -11,6 +13,11 @@
   "events": {
     "build_complete": {
       "audio_cue": "/SE/Build_Complete/structure_small"
+    },
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 0.6,
+      "effect_spec": "/pa/effects/specs/capture_fx_structure.pfx"
     },
     "died": {
       "audio_cue": "/SE/Death/structure_small",

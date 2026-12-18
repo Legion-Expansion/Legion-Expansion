@@ -1,0 +1,4 @@
+{
+  "base_spec": "/pa/units/land/fabrication_bot_combat_adv/fabrication_bot_combat_adv_tool_capture.json",
+  "exclude_unit_types": "(Factory | Fabber) - Custom1"
+}

@@ -9,16 +9,16 @@
   },
   "base_spec": "/pa/units/orbital/base_orbital/base_orbital.json",
   "build_metal_cost": 200,
-  "command_caps": [
-    "ORDER_Move",
-    "ORDER_Patrol",
-    "ORDER_Attack",
-    "ORDER_Assist"
-  ],
+  "command_caps": ["ORDER_Move", "ORDER_Patrol", "ORDER_Assist"],
   "energy_efficiency_requirement": 0.9,
   "events": {
     "build_complete": {
       "audio_cue": "/SE/Build_Complete/orbital"
+    },
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 2.14,
+      "effect_spec": "/pa/effects/specs/capture_fx.pfx"
     },
     "fired0": {
       "audio_cue": "/SE/Weapons/orb/orb_fighter_fire",

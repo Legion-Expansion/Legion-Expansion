@@ -43,6 +43,11 @@
     "build_complete": {
       "audio_cue": "/SE/Build_Complete/fab"
     },
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 0.71,
+      "effect_spec": "/pa/effects/specs/capture_fx.pfx"
+    },
     "died": {
       "effect_scale": 1.75
     }
@@ -60,7 +65,7 @@
     }
   ],
   "guard_layer": "WL_LandHorizontal",
-  "max_health": 500,
+  "max_health": 535,
   "mesh_bounds": [4.925, 7.123, 4.25],
   "model": {
     "animtree": "/pa/anim/anim_trees/fabrication_turret_anim_tree.json",

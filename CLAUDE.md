@@ -164,6 +164,12 @@ writes them at step 6:
 
 Only files that actually differ from the resolved vanilla spec are written out.
 
+The shadows make vanilla units interact with **Legion** content only. Do not add another
+faction's units or projectiles to them, such as the Bugs or Exiles nukes to an interceptor's
+`anti_entity_targets`. Cross-faction interaction belongs to that faction's mod or to
+Commander-Merger (`com.pa.ferretmaster.commander-merge`), a dependency of the Bugs and Exiles
+mods, which already gives the vanilla nuke interceptors every faction's nukes.
+
 ### `check.py` gates
 
 - Each file path that the build copies from `src/shared`, `src/client`, and `src/server`, compared
@@ -382,6 +388,11 @@ git-flow: `master` (release only, never commit directly) ← `develop` ← `feat
 Commits are small and single-purpose, with a concise subject and detail in the body. A PR changes
 only what the request needs — no drive-by reformatting or clean-up.
 
+Legion has no test suite, and starting one is a separate project. Decline a review finding whose
+fix is "add a test"; do not add a test harness to a PR to meet it. A finding about a real defect
+still stands: check it by hand, for example with a direct call to the function, and say how in
+the PR's testing section.
+
 `CHANGELOG.md` is user-facing, newest first, with an `## Unreleased` section at the top and
 `### General` / `### Balance` / `### Bugfix` / `### AI` / `### Translations` subsections.
 
@@ -389,8 +400,25 @@ only what the request needs — no drive-by reformatting or clean-up.
 
 `install_prod.py` writes into `../com.pa.legion-expansion-client` and
 `../com.pa.legion-expansion-server` — sibling clones of this repo's directory, which must exist
-first. Order: bump the `src/base_modinfo.json` version → merge `develop` into `master` → tag the
-release → run `install_prod.py` → review, commit and push each of the two repos separately.
+first. The repo's GitHub releases are immutable, so a published release's tag can never be used
+again. Keep the steps that cannot be undone until last:
+
+1. On `develop`, rename the CHANGELOG's `## Unreleased` heading to `## vX.Y.Z - YYYY-MM-DD`,
+   and set the same version in `src/base_modinfo.json` (`version`) and `.sonarcloud.properties`
+   (`sonar.projectVersion`). Commit.
+2. Merge `develop` into `master` locally with `--no-ff`. `git diff develop master` must then be
+   empty.
+3. In Git Bash, run `python src/install_prod.py < /dev/null`. With stdin closed, a gate stop
+   ends in an `EOFError` instead of waiting at `input()`.
+4. Review each release repo's diff against the version's CHANGELOG section.
+5. Push `develop` and `master`.
+6. Tag the `master` merge commit yourself (`git tag vX.Y.Z <merge SHA>`) and push the tag. Do not
+   let `gh release create` make the tag: it tags the default branch, `develop`, which put v1.34.1
+   on the prep commit instead of the merge.
+7. Commit (`Release vX.Y.Z`) and push each release repo separately.
+8. Publish with
+   `gh release create vX.Y.Z --verify-tag --title vX.Y.Z --notes-file <file> --discussion-category Announcements`.
+   The notes are the version's CHANGELOG section without its `##` heading.
 
 The release clones have `core.ignorecase` on, so `git add` records nothing when a built file
 changes only the case of its name, and the old name ships. After the build, `install_prod.py`

@@ -19,6 +19,11 @@
     "build_complete": {
       "audio_cue": "/SE/Build_Complete/metal"
     },
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 0.87,
+      "effect_spec": "/pa/effects/specs/capture_fx_structure.pfx"
+    },
     "died": {
       "audio_cue": "/SE/Death/Factory",
       "effect_scale": 0.75
@@ -52,13 +57,13 @@
         {
           "channel": "sight",
           "layer": "surface_and_air",
-          "radius": 100,
+          "radius": 75,
           "shape": "capsule"
         },
         {
           "channel": "sight",
           "layer": "underwater",
-          "radius": 100,
+          "radius": 75,
           "shape": "capsule"
         }
       ]

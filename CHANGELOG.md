@@ -1,5 +1,43 @@
 # CHANGELOG
 
+## v1.35.0 - 2026-12-18
+
+### General
+
+- Legion Commanders, Praetorian, Guardian, and Remora can now capture enemy and neutral units, with the capture arms of the vanilla Commander, Colonel, Stitch, and Mend. They cannot capture non-Legion factories or fabricators, except combat fabricators
+- All Legion units now show the vanilla capture effect when they are captured
+- Spoilers now lose capture progress at the same rate as the vanilla Land Mine
+
+### Balance
+
+- Peacekeeper and Patriot now stop as soon as they are ordered to
+- Torpedoes now target Stokes before other mobile units
+- Advanced Mass Extractor now matches the vanilla Advanced Metal Extractor: build cost reduced from 1800 to 1600, and metal production reduced from 18 to 14
+- Mass Extractor and Advanced Mass Extractor sight radius reduced from 100 to 75, matching the vanilla extractors
+- Legion Commanders can now build the Advanced Mass Extractor
+- Jackal, Scarab, Arsonist, Shredder, and Archer area builds now use the vanilla turret spacing
+- Unfinished Rigs now decay at the same rate as the vanilla Jig
+- Fabricator health increased: Fabrication Walker from 65 to 100, Armour Fabricator from 185 to 200, Advanced Fabrication Walker from 150 to 200, Advanced Fabrication Flyer from 160 to 165, and Advanced Armour Fabricator from 500 to 535
+
+### AI
+
+- Stops sending Legion land raid platoons after targets on the seabed just because one of their units can hit them
+- Counts only the fabbers that can build an Orbital Launcher before it rushes one
+
+### Bugfix
+
+- Fabrication ships, Barnacles, and Piranhas no longer try to move through Clots
+- Praetorian can now reclaim underwater, on the seabed, and on cliffs
+- Jaeger now has the use order
+- Spectre no longer has an attack order
+- Fabrication Starship no longer has a use order
+- Legion Commanders now count as amphibious units
+- Legion Commanders now show their anti-air range, not their Uber Cannon range
+- Legion structures now have the alternative area build patterns of their vanilla equivalents
+- Advanced Fabrication Flyer's build arm now has the pitch range of the other advanced fabricators
+- Odin now shows its whole death explosion, and the two lights on its main turret
+- Odin's right anti-air turret now shows its muzzle flash
+
 ## v1.34.4 - 2026-12-04
 
 ### AI

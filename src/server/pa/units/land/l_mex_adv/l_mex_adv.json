@@ -11,13 +11,18 @@
     }
   },
   "base_spec": "/pa/units/land/base_structure/base_structure.json",
-  "build_metal_cost": 1800,
+  "build_metal_cost": 1600,
   "consumption": {
     "energy": 0
   },
   "events": {
     "build_complete": {
       "audio_cue": "/SE/Build_Complete/metal"
+    },
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 0.78,
+      "effect_spec": "/pa/effects/specs/capture_fx_structure.pfx"
     },
     "died": {
       "audio_cue": "/SE/Death/Factory",
@@ -48,7 +53,7 @@
   },
   "placement_size": [16, 16],
   "production": {
-    "metal": 18
+    "metal": 14
   },
   "recon": {
     "observer": {
@@ -56,13 +61,13 @@
         {
           "channel": "sight",
           "layer": "surface_and_air",
-          "radius": 100,
+          "radius": 75,
           "shape": "capsule"
         },
         {
           "channel": "sight",
           "layer": "underwater",
-          "radius": 100,
+          "radius": 75,
           "shape": "capsule"
         }
       ]
@@ -84,6 +89,7 @@
     "UNITTYPE_MetalProduction",
     "UNITTYPE_FabAdvBuild",
     "UNITTYPE_Economy",
+    "UNITTYPE_CmdBuild",
     "UNITTYPE_Custom1"
   ]
 }

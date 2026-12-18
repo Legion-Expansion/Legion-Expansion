@@ -2,7 +2,9 @@
   "display_name": "!LOC:Archer",
   "description": "!LOC:Advanced Anti-Air Turret - Fires homing rockets which deal splash damage. Only attacks air targets.",
   "TEMP_texelinfo": 21.7624,
-  "area_build_separation": 18,
+  "alt_area_build_separation": 58,
+  "alt_area_build_type": "Sphere",
+  "area_build_separation": 72,
   "atrophy_cool_down": 15,
   "atrophy_rate": 26.66667,
   "base_spec": "/pa/units/land/base_structure/base_structure.json",
@@ -11,6 +13,11 @@
   "events": {
     "build_complete": {
       "audio_cue": "/SE/Build_Complete/structure_small"
+    },
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 0.72,
+      "effect_spec": "/pa/effects/specs/capture_fx_structure.pfx"
     },
     "died": {
       "audio_cue": "/SE/Death/structure_small",

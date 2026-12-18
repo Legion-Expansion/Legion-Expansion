@@ -2,6 +2,16 @@
   "display_name": "!LOC:Clot",
   "description": "!LOC:Wall - Very durable. Blocks enemy fire only.",
   "TEMP_texelinfo": 16.14,
+  "alt_area_build_pattern": [
+    [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0
+    ]
+  ],
+  "alt_area_build_separation": 0.5,
+  "alt_area_build_type": "Sphere",
+  "alt_area_max_radius": 200,
   "area_build_separation": 1,
   "atrophy_cool_down": 0.5,
   "atrophy_rate": 20,
@@ -10,6 +20,11 @@
   "events": {
     "build_complete": {
       "audio_cue": "/SE/Build_Complete/barrier"
+    },
+    "captured": {
+      "effect_attached": true,
+      "effect_scale": 0.4,
+      "effect_spec": "/pa/effects/specs/capture_fx_structure.pfx"
     },
     "died": {
       "audio_cue": "/SE/Death/barrier",
@@ -64,6 +79,10 @@
         },
         {
           "move_type": "hover",
+          "stamp_type": "wall"
+        },
+        {
+          "move_type": "water-hover",
           "stamp_type": "wall"
         },
         {
