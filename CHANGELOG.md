@@ -1,6 +1,6 @@
 # CHANGELOG
 
-## Unreleased
+## v1.35.0 - 2026-12-18
 
 ### General
 
