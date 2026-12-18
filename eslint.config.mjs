@@ -57,6 +57,10 @@ export default defineConfig([
     rules: {
       ...esX.configs["flat/no-new-in-esnext"].rules,
       ...esX.configs["flat/no-new-in-esnext-intl-api"].rules,
+      // Scene scripts run in sloppy mode, where a function declared in a block
+      // also replaces the enclosing function's variable of that name. ESLint
+      // parses them as strict, so it cannot see that.
+      "es-x/no-block-scoped-functions": "error",
     },
   },
   {
