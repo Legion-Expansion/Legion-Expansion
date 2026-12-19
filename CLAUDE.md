@@ -199,7 +199,7 @@ mods, which already gives the vanilla nuke interceptors every faction's nukes.
 - No file that the build copies from `src/shared`, `src/client`, or `src/server`, and no folder
   that holds one at any depth, compares equal, without case, to a path
   that the build writes into a mod after the step 4 copy. `written_paths` in `check.py` lists
-  those paths: the repository's `LICENSE` and `README.md` (both mods),
+  those paths: the repository's `LICENSE` and `README.md` (both mods), its `CHANGELOG.md` (client),
   `ui/mods/com.pa.legion-expansion/version.js` (client), and the shadows that `update_shadows.py`
   plans (specs and lists in the server, `.pfx` copies in the client). At a written file path the
   build writes over a file and fails on a folder; at a written folder path it fails on a file.

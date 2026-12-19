@@ -45,7 +45,6 @@ package.json export-ignore
 package-lock.json export-ignore
 
 # Docs for contributors, not for the build
-CHANGELOG.md export-ignore
 CLAUDE.md export-ignore
 CONTRIBUTING.md export-ignore
 
