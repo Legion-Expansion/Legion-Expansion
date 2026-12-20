@@ -9,8 +9,9 @@ export default defineConfig([
   {
     files: ["**/*.js"],
     languageOptions: {
-      // A parser setting, not a claim about PA - restrict-to-es5 below does that.
-      ecmaVersion: 6,
+      // ES2026 is the newest edition PA's CEF (Chromium 150) runs in full, so later
+      // syntax fails to parse even where es-x has no rule for it.
+      ecmaVersion: 2026,
       parserOptions: {
         ecmaFeatures: {
           impliedStrict: true,
@@ -49,76 +50,72 @@ export default defineConfig([
     },
   },
   {
-    // Shipped game code. This forbids every post-ES5 feature, syntax and builtins
-    // alike; the block below whitelists back what Chrome 40 has. The inversion is
-    // deliberate - a new builtin is unavailable until proven otherwise.
+    // Shipped game code runs in PA's CEF (Chromium 150), which has all of ES2026.
+    // es-x has no restrict-to-es2026, so this bans what came after it instead.
     files: ["src/**/*.js"],
-    ...esX.configs["flat/restrict-to-es5"],
-  },
-  {
-    // Exhaustive, not as-needed: no entry means no. Each trailing comment is the
-    // Chrome release that shipped the feature, which must be <= 40.
-    files: ["src/**/*.js"],
+    plugins: { "es-x": esX },
     rules: {
-      // Array.prototype.values is deliberately absent - Chrome 66.
-      "es-x/no-array-prototype-entries": "off", // Chrome 38
-      "es-x/no-array-prototype-keys": "off", // Chrome 38
-      "es-x/no-for-of-loops": "off", // Chrome 38
-      "es-x/no-generators": "off", // Chrome 39
-      "es-x/no-map": "off", // Chrome 38
-      "es-x/no-math-acosh": "off", // Chrome 38
-      "es-x/no-math-asinh": "off", // Chrome 38
-      "es-x/no-math-atanh": "off", // Chrome 38
-      "es-x/no-math-cbrt": "off", // Chrome 38
-      "es-x/no-math-clz32": "off", // Chrome 38
-      "es-x/no-math-cosh": "off", // Chrome 38
-      "es-x/no-math-expm1": "off", // Chrome 38
-      "es-x/no-math-fround": "off", // Chrome 38
-      "es-x/no-math-hypot": "off", // Chrome 38
-      "es-x/no-math-imul": "off", // Chrome 28
-      "es-x/no-math-log10": "off", // Chrome 38
-      "es-x/no-math-log1p": "off", // Chrome 38
-      "es-x/no-math-log2": "off", // Chrome 38
-      "es-x/no-math-sign": "off", // Chrome 38
-      "es-x/no-math-sinh": "off", // Chrome 38
-      "es-x/no-math-tanh": "off", // Chrome 38
-      "es-x/no-math-trunc": "off", // Chrome 38
-      "es-x/no-number-epsilon": "off", // Chrome 34
-      "es-x/no-number-isfinite": "off", // Chrome 19
-      "es-x/no-number-isinteger": "off", // Chrome 34
-      "es-x/no-number-isnan": "off", // Chrome 25
-      "es-x/no-number-issafeinteger": "off", // Chrome 34
-      "es-x/no-number-maxsafeinteger": "off", // Chrome 34
-      "es-x/no-number-minsafeinteger": "off", // Chrome 34
-      "es-x/no-number-parsefloat": "off", // Chrome 34
-      "es-x/no-number-parseint": "off", // Chrome 34
-      "es-x/no-object-getownpropertysymbols": "off", // Chrome 38
-      "es-x/no-object-is": "off", // Chrome 19
-      "es-x/no-object-setprototypeof": "off", // Chrome 34
-      "es-x/no-promise": "off", // Chrome 32
-      "es-x/no-set": "off", // Chrome 38
-      "es-x/no-string-prototype-normalize": "off", // Chrome 34
-      "es-x/no-symbol": "off", // Chrome 38
-      "es-x/no-typed-arrays": "off", // Chrome 7
-      "es-x/no-weak-map": "off", // Chrome 36
-      "es-x/no-weak-set": "off", // Chrome 36
-    },
-  },
-  {
-    // Already errors via restrict-to-es5. Restated so each reads as deliberate
-    // rather than as an oversight next to the whitelist.
-    files: ["src/**/*.js"],
-    rules: {
-      "es-x/no-block-scoped-variables": "error",
+      ...esX.configs["flat/no-new-in-esnext"].rules,
+      ...esX.configs["flat/no-new-in-esnext-intl-api"].rules,
+      // Scene scripts run in sloppy mode, where a function declared in a block
+      // also replaces the enclosing function's variable of that name. ESLint
+      // parses them as strict, so it cannot see that.
       "es-x/no-block-scoped-functions": "error",
-      // PA's own polyfill makes these one-argument, so they return a wrong answer
-      // rather than throwing. Use _.startsWith / _.endsWith.
-      "es-x/no-string-prototype-startswith": "error",
-      "es-x/no-string-prototype-endswith": "error",
     },
   },
   {
-    // Tooling config, not shipped, so not bound by the Chrome 40 constraint. The
+    // es-x 9.x still files these ES2026 features under esnext.
+    files: ["src/**/*.js"],
+    rules: {
+      "es-x/no-array-fromasync": "off",
+      "es-x/no-error-iserror": "off",
+      "es-x/no-iterator-concat": "off",
+      "es-x/no-json-israwjson": "off",
+      "es-x/no-json-parse-reviver-context-parameter": "off",
+      "es-x/no-json-rawjson": "off",
+      "es-x/no-map-prototype-getorinsert": "off",
+      "es-x/no-map-prototype-getorinsertcomputed": "off",
+      "es-x/no-math-sumprecise": "off",
+      "es-x/no-uint8array-frombase64": "off",
+      "es-x/no-uint8array-fromhex": "off",
+      "es-x/no-uint8array-prototype-setfrombase64": "off",
+      "es-x/no-uint8array-prototype-setfromhex": "off",
+      "es-x/no-uint8array-prototype-tobase64": "off",
+      "es-x/no-uint8array-prototype-tohex": "off",
+      "es-x/no-weakmap-prototype-getorinsert": "off",
+      "es-x/no-weakmap-prototype-getorinsertcomputed": "off",
+      "es-x/no-intl-locale-prototype-firstdayofweek": "off",
+      "es-x/no-intl-locale-prototype-getcalendars": "off",
+      "es-x/no-intl-locale-prototype-getcollations": "off",
+      "es-x/no-intl-locale-prototype-gethourcycles": "off",
+      "es-x/no-intl-locale-prototype-getnumberingsystems": "off",
+      "es-x/no-intl-locale-prototype-gettextinfo": "off",
+      "es-x/no-intl-locale-prototype-gettimezones": "off",
+      "es-x/no-intl-locale-prototype-getweekinfo": "off",
+    },
+  },
+  {
+    // Scene scripts share one global scope. A top-level let, const or class
+    // that another script also declares is a SyntaxError, and that script never runs.
+    files: ["src/**/*.js"],
+    rules: {
+      "no-restricted-syntax": [
+        "error",
+        {
+          selector: "Program > VariableDeclaration[kind!='var']",
+          message:
+            "Scene scripts share one global scope: use var, or declare it inside a function.",
+        },
+        {
+          selector: "Program > ClassDeclaration",
+          message:
+            "Scene scripts share one global scope: declare the class inside a function.",
+        },
+      ],
+    },
+  },
+  {
+    // Tooling config, not shipped, so not bound by the CEF constraint. The
     // block above targets **/*.js, which does not match .mjs, so this restates
     // js/recommended rather than overriding it.
     files: ["**/*.mjs"],

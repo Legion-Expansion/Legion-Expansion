@@ -55,16 +55,15 @@ npm run format       # prettier --write .
 ```
 
 Every dependency is pinned to a **major** version, so minors and patches float. `.browserslistrc`
-(`chrome 40`) is not decoration — `stylelint-no-unsupported-browser-features` reads it, and without
+(`chrome 150`) is not decoration — `stylelint-no-unsupported-browser-features` reads it, and without
 it that whole automatic half of the CSS config silently checks against the wrong browser.
 
 `eslint.config.mjs` layers four things over `js/recommended`: the PA globals, `lodash/v3` with
 `prefer-lodash-method`, `curly: all`, and — for everything under `src/` — `eslint-plugin-es-x`'s
-`restrict-to-es5`, which bans **every** post-ES5 feature and then whitelists back, one rule at a
-time, only what Chrome 40 shipped. Each whitelist entry carries the Chrome version that added the
-feature; anything above 40 stays banned. `String.prototype.startsWith`/`endsWith` are re-banned on
-purpose — PA's own polyfill is one-argument and silently returns a wrong answer, so use
-`_.startsWith` / `_.endsWith`.
+`no-new-in-esnext` rules, which ban every feature after ES2026, the newest edition PA's CEF
+(Chromium 150) runs in full. `ecmaVersion: 2026` makes newer syntax a parse error. A top-level
+`let`, `const` or `class` under `src/` is banned too: every script in a scene shares one global
+scope, so a name another script also declares is a SyntaxError that stops the script.
 
 ESLint is pinned to **9.x**: `eslint-plugin-lodash` is unmaintained and calls `context.getSourceCode`,
 removed in ESLint 10. `eslint-plugin-es-x` is pinned to 9.x for the same reason (its 10.x needs
@@ -320,10 +319,8 @@ Key pieces:
 - `new_game.js` (shared) detects the server mod via `model.gameModIdentifiers()` — always checking
   **both** the plain and `-dev` identifiers — and colours Legion commanders in the picker.
 
-Engine constraints: PA renders the UI with CEF (Chromium 150) by default, but it can fall back to
-Coherent UI on Chrome 40, and the launch option `--ui-backend coherent` also selects it. So shipped
-code targets Chrome 40: ES5 plus a little ES6 — no `let`, arrow functions, template literals or
-`class`; a parse error kills the whole shared scene scope. lodash is **3.9.3** (`_.pluck`,
+Engine constraints: PA renders the UI with CEF (Chromium 150), so shipped code may use ES2026 and
+nothing later, and no top-level `let`, `const` or `class`; a parse error kills the whole script. lodash is **3.9.3** (`_.pluck`,
 `_.forOwn` exist; v4 names do not). `curly: all` and `lodash/prefer-lodash-method` are enforced as
 errors.
 
