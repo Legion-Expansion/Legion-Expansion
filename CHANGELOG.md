@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## v1.35.1 - 2026-12-22
+
+### General
+
+- Legion's changelog now ships with the mod, so Mod Changelogs can show it
+
 ## v1.35.0 - 2026-12-18
 
 ### General
