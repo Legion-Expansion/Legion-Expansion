@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## v1.35.2 - 2026-12-24
+
+### AI
+
+- Sends Legion land units to another planet only once a planet that needs them has a teleporter
+
 ## v1.35.1 - 2026-12-22
 
 ### General
