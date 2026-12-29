@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## Unreleased
+
+### General
+
+- Requires Mod Changelogs, which Community Mods installs with this mod
+
 ## v1.35.2 - 2026-12-24
 
 ### AI
