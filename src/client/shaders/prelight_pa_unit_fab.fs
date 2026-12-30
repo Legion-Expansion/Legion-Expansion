@@ -193,7 +193,8 @@ void mainLegion()
     float hex_height_field = 0; //1 - ceil(abs(mod(v_ModelPosition.z, hexHeight) / hexHeight - 0.5) - 0.1);
 
     float hex_distfield = max(1 - ceil(getHexWireOverlay() - 0.1), hex_height_field);
-    float hexCell = pow(snoise(vec3(xyToHex(v_ModelPosition, hexSize).xy / 3, build_fraction * 10)), 2);// + 1 - hex_distfield;
+    float hexNoise = snoise(vec3(xyToHex(v_ModelPosition, hexSize).xy / 3, build_fraction * 10));
+    float hexCell = hexNoise * hexNoise;// + 1 - hex_distfield;
 
     // distance field * "size" to approximate world scale distance field
     float wire_distfield = (0.9864 - diffuse_raw.a) * wire_width * 0.25;
