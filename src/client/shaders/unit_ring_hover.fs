@@ -65,9 +65,7 @@ void main()
     float inside_ring_edge = 1.0 - smoothstep(0.0, 1.0, ((pixel_d - black_edge_pixel_width - max(2.0, radius_in_pixels * ring_thickness_base) - selection_offset) + 0.5) * 0.25);
     float inside_falloff = smoothstep(0.0, 1.0, (pixel_d - black_edge_pixel_width) / (radius_in_pixels * (0.25 + ring_thickness_base)));
 
-    float angle_gradient = acos(normalize(dxy).x);
-    if (dxy.y < 0.0)
-        angle_gradient *= -1.0;
+    float angle_gradient = dxy != vec2(0.0) ? atan(dxy.y, dxy.x) : 0.0;
 
     angle_gradient = sin((angle_gradient - mod(Time.x * anim_speed.x, 1.0) * 3.141592 * 2.0) * 5.0);
 
