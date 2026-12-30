@@ -25,6 +25,13 @@ in vec3 v_ModelPosition;
 
 out vec4 out_FragData[4];
 
+// The stock normalizeOr is only in prelight_include.fs from PA build 124762, and a second one would clash with it.
+vec3 legionNormalizeOr(vec3 v, vec3 fallback)
+{
+    float len = length(v);
+    return len > 0.0 ? v / len : fallback;
+}
+
 float hex(vec2 p) {
   p.x *= 0.57735*2.0;
     p.y += mod(floor(p.x), 2.0)*0.5;
@@ -80,6 +87,7 @@ void mainVanila()
     vec2 tc = v_TexCoord;
     vec4 diffuse_raw = texture(DiffuseTexture, tc);
     vec4 material_raw = texture(MaterialTexture, tc);
+    vec4 mask = texture(MaskTexture, tc);
 
     float build_fraction = BuildInfo.x;
     float wire_width = BuildInfo.y;
@@ -121,7 +129,7 @@ void mainVanila()
     // end of fab process, should be it's own var or encoded in to build_fraction > 1.0
     float fab_fade = clamp((1.0 - build_fraction) * 10.0, 0.0, 1.0);
 
-    float wire_prefab_scale = 0.15 / clamp(pow(radial_fraction - wirefill_timer - 0.01, 0.5), 0.01, 1.0);
+    float wire_prefab_scale = 0.15 / sqrt(clamp(radial_fraction - wirefill_timer - 0.01, 0.0001, 1.0));
     float wire_postfab_scale = 0.025;
     float wire_hide_scale = 0.0;
     float wire_fab_scale = mix(wire_postfab_scale, wire_prefab_scale, build_mask) * wire_anim;
@@ -135,8 +143,7 @@ void mainVanila()
     vec3 build_color = TeamColor_Primary.xyz;
     vec3 fab_color = vec3(1.5, 3.0, 0.0);
 
-    vec4 mask = texture(MaskTexture, tc);
-    vec3 viewNormal = normalize(v_Normal);
+    vec3 viewNormal = legionNormalizeOr(v_Normal, -normalize(v_Forward));
 
 
     // Mix team color - fast & cheap photoshop overlay
@@ -171,6 +178,7 @@ void mainLegion()
     vec2 tc = v_TexCoord;
     vec4 diffuse_raw = texture(DiffuseTexture, tc);
     vec4 material_raw = texture(MaterialTexture, tc);
+    vec4 mask = texture(MaskTexture, tc);
 
     float build_fraction = BuildInfo.x;
     float wire_width = BuildInfo.y;
@@ -232,7 +240,7 @@ void mainLegion()
     // end of fab process, should be it's own var or encoded in to build_fraction > 1.0
     float fab_fade = clamp((1.0 - build_fraction) * 10.0, 0.0, 1.0);
 
-    float wire_prefab_scale = 0.15 / clamp(pow(radial_fraction - wirefill_timer - 0.01, 0.5), 0.01, 1.0);
+    float wire_prefab_scale = 0.15 / sqrt(clamp(radial_fraction - wirefill_timer - 0.01, 0.0001, 1.0));
     float wire_postfab_scale = 0.025;
     float wire_hide_scale = 0.0;
     float wire_fab_scale = mix(wire_postfab_scale, wire_prefab_scale, build_mask) * wire_anim;
@@ -247,8 +255,7 @@ void mainLegion()
     vec3 fab_color = vec3(100, 0.2, 0.0);
     vec3 fab_color2 = mix(build_color, fab_color, 0.05);
 
-    vec4 mask = texture(MaskTexture, tc);
-    vec3 viewNormal = normalize(v_Normal);
+    vec3 viewNormal = legionNormalizeOr(v_Normal, -normalize(v_Forward));
 
 
     // Mix team color - fast & cheap photoshop overlay
