@@ -58,19 +58,18 @@ Every dependency is pinned to a **major** version, so minors and patches float. 
 (`chrome 150`) is not decoration — `stylelint-no-unsupported-browser-features` reads it, and without
 it that whole automatic half of the CSS config silently checks against the wrong browser.
 
-`eslint.config.mjs` layers four things over `js/recommended`: the PA globals, `lodash/v3` with
-`prefer-lodash-method`, `curly: all`, and — for everything under `src/` — `eslint-plugin-es-x`'s
-`no-new-in-esnext` rules, which ban what came after ES2026, the newest edition PA's CEF
-(Chromium 150) runs in full. Those rules miss the newer iterator methods (`chunks`, `windows`,
-`join`, `includes`), which Chromium 150 lacks, so `no-nonstandard-iterator-prototype-properties`
-bans them. It misses a call on a value whose type it cannot infer, such as a function parameter.
+`eslint.config.mjs` layers three things over `js/recommended`: the PA globals, `curly: all`, and —
+for everything under `src/` — `eslint-plugin-es-x`'s rules, which ban what came after ES2026, the
+newest edition PA's CEF (Chromium 150) runs in full. es-x cannot tell the type of a function
+parameter, so a call on one to a method that Chromium 150 lacks, such as `Iterator.prototype.join`,
+passes lint.
 `ecmaVersion: 2026` makes newer syntax a parse error. A top-level `let`, `const` or `class` under
 `src/` is banned too: every script in a scene shares one global scope, so a name another script
 also declares is a SyntaxError that stops the script.
 
-ESLint is pinned to **9.x**: `eslint-plugin-lodash` is unmaintained and calls `context.getSourceCode`,
-removed in ESLint 10. `eslint-plugin-es-x` is pinned to 9.x for the same reason (its 10.x needs
-ESLint ≥ 10.6). Dropping the lodash plugin is the prerequisite for moving to ESLint 10.
+Write new code with native JS, not lodash. Replace an existing lodash call only when you change the
+code around it, and check the edge cases first: lodash methods accept `null` and `undefined`, and
+`_.forEach` stops when its callback returns `false`.
 
 SonarLint runs in connected mode against SonarCloud project `Legion-Expansion_Legion-Expansion`
 (`.vscode/settings.json`); `.sonarcloud.properties` carries `sonar.projectVersion` and must be
@@ -324,8 +323,7 @@ Key pieces:
 
 Engine constraints: PA renders the UI with CEF (Chromium 150), so shipped code may use ES2026 and
 nothing later, and no top-level `let`, `const` or `class`; a parse error kills the whole script. lodash is **3.9.3** (`_.pluck`,
-`_.forOwn` exist; v4 names do not). `curly: all` and `lodash/prefer-lodash-method` are enforced as
-errors.
+`_.forOwn` exist; v4 names do not). `curly: all` is enforced as an error.
 
 ## Assets and conventions
 

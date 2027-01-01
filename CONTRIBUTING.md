@@ -15,8 +15,7 @@ npm run format      # prettier --write
 ```
 
 Each dependency is pinned to a major version in `package.json`; minor and patch updates are picked
-up automatically. Note that ESLint is held at 9.x because `eslint-plugin-lodash` is unmaintained and
-does not run on 10.
+up automatically.
 
 SonarLint is the exception - it is an IDE extension rather than an npm package. `.vscode/settings.json`
 wires it to this project in connected mode.
