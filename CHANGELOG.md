@@ -1,5 +1,23 @@
 # CHANGELOG
 
+## Unreleased
+
+### General
+
+- Requires Mod Changelogs, which Community Mods installs with this mod
+
+## v1.35.2 - 2026-12-24
+
+### AI
+
+- Sends Legion land units to another planet only once a planet that needs them has a teleporter
+
+## v1.35.1 - 2026-12-22
+
+### General
+
+- Legion's changelog now ships with the mod, so Mod Changelogs can show it
+
 ## v1.35.0 - 2026-12-18
 
 ### General

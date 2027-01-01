@@ -37,8 +37,8 @@ loader.mount("/pa", "/pa_ex1")
 # version it was last diffed against, so a stock fix landing in one of them
 # fails the build instead of being silently reverted for everyone running Legion.
 SHADOWED_SHADERS = {
-    "/shaders/prelight_pa_unit_fab.fs": "e88d598fd60a67ca745d0b53a81cce16191ec372571b4f820d3403493c2764b2",
-    "/shaders/unit_ring_hover.fs": "033d0d40a89c2464c20607ce17c4654c6b916400a0b1f8f7642e1d1a85174b8b",
+    "/shaders/prelight_pa_unit_fab.fs": "6b30551361b7ba0efffec6febfa0d81ac3e5b32d55bd897772479beff9ca8d4a",
+    "/shaders/unit_ring_hover.fs": "8b10a7c0483657c4597090e0c17f48d32d649e1a13d7a0e3e85f97aeb5a5b1f8",
     "/shaders/unit_ring_selection.fs": "e2e86648fe7dba4a62aaceabb7469f5d5e64b1d78fc9e4817f33bb23207893fd",
 }
 

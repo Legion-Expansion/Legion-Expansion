@@ -7,6 +7,7 @@ import subprocess
 
 MODINFO = "modinfo.json"
 LICENCE_FILES = ("LICENSE", "README.md")
+CHANGELOG = "CHANGELOG.md"
 VERSION_JS = "ui/mods/com.pa.legion-expansion/version.js"
 
 # build.py copies shared and client into one mod, and shared and server into the other.
@@ -161,6 +162,7 @@ def non_ascii_paths(found):
 # listed: the build reads each half's copy.
 def written_paths(shadows):
     written = {name: {"client", "server"} for name in LICENCE_FILES}
+    written[CHANGELOG] = {"client"}
     written[VERSION_JS] = {"client"}
     for mod, files in shadows.items():
         for path in files:

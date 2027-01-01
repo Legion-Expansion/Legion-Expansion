@@ -24,7 +24,7 @@ from utils.update_shadows import plan_shadows
 from utils.update_shadows import write_shadows
 from utils.check import check_mod
 from utils.check import check_source_paths
-from utils.check import LICENCE_FILES
+from utils.check import CHANGELOG, LICENCE_FILES
 from utils.check import VERSION_JS
 from utils.check import written_paths
 from utils.format_json import format_files
@@ -137,6 +137,10 @@ def generate_mods(is_dev_mode):
         print(f"COPY licence to {output_dir}")
         for name in LICENCE_FILES:
             shutil.copyfile(join("..", name), join(output_dir, name))
+
+    # Mod Changelogs reads it from the client mod, which is mounted at the menu.
+    print(f"COPY changelog to {client_output_dir}")
+    shutil.copyfile(join("..", CHANGELOG), join(client_output_dir, CHANGELOG))
 
     # Update the modinfos
     pajson.dumpf(server_modinfo, join(server_output_dir, "modinfo.json"), indent=2)

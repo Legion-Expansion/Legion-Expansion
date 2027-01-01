@@ -2,7 +2,10 @@
   "display_name": "Legion Expansion Client",
   "identifier": "com.pa.legion-expansion-client",
   "context": "client",
-  "dependencies": ["com.pa.legion-expansion-server"],
+  "dependencies": [
+    "com.pa.legion-expansion-server",
+    "com.pa.quitch.mod-changelogs"
+  ],
   "scenes": {
     "settings": ["coui://ui/mods/com.pa.legion-expansion/settings.js"],
     "shared_build": ["coui://ui/mods/com.pa.legion-expansion/shared_build.js"],
