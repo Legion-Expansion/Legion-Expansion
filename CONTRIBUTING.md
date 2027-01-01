@@ -15,8 +15,7 @@ npm run format      # prettier --write
 ```
 
 Each dependency is pinned to a major version in `package.json`; minor and patch updates are picked
-up automatically. Note that ESLint is held at 9.x because `eslint-plugin-lodash` is unmaintained and
-does not run on 10.
+up automatically.
 
 SonarLint is the exception - it is an IDE extension rather than an npm package. `.vscode/settings.json`
 wires it to this project in connected mode.
@@ -45,5 +44,5 @@ Any submissions should follow the requirements below:
 - HTML is loaded from a separate file, not included in the body of JavaScript.
 - File shadowing will not be used unless unavoidable.
 - Camel case will be used for variables.
-- Code must comply with lodash 3.9.3/Chrome 40 support.
+- Code must comply with lodash 3.9.3/Chromium 150 (ES2026) support.
 - Commit summaries must be informative but concise, with any required detail in the body.
