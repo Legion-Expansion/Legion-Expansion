@@ -57,6 +57,9 @@ export default defineConfig([
     rules: {
       ...esX.configs["flat/no-new-in-esnext"].rules,
       ...esX.configs["flat/no-new-in-esnext-intl-api"].rules,
+      // Catches the iterator methods chunks, windows, join and includes, which
+      // Chromium 150 lacks and the esnext rules of es-x 9.x miss.
+      "es-x/no-nonstandard-iterator-prototype-properties": "error",
       // Scene scripts run in sloppy mode, where a function declared in a block
       // also replaces the enclosing function's variable of that name. ESLint
       // parses them as strict, so it cannot see that.
