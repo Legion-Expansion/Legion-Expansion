@@ -60,10 +60,12 @@ it that whole automatic half of the CSS config silently checks against the wrong
 
 `eslint.config.mjs` layers four things over `js/recommended`: the PA globals, `lodash/v3` with
 `prefer-lodash-method`, `curly: all`, and — for everything under `src/` — `eslint-plugin-es-x`'s
-`no-new-in-esnext` rules, which ban every feature after ES2026, the newest edition PA's CEF
-(Chromium 150) runs in full. `ecmaVersion: 2026` makes newer syntax a parse error. A top-level
-`let`, `const` or `class` under `src/` is banned too: every script in a scene shares one global
-scope, so a name another script also declares is a SyntaxError that stops the script.
+`no-new-in-esnext` rules, which ban what came after ES2026, the newest edition PA's CEF
+(Chromium 150) runs in full. es-x 9.x has no rule for the newer iterator methods `chunks`,
+`windows` and `join`, which Chromium 150 does not have, so lint does not catch them.
+`ecmaVersion: 2026` makes newer syntax a parse error. A top-level `let`, `const` or `class` under
+`src/` is banned too: every script in a scene shares one global scope, so a name another script
+also declares is a SyntaxError that stops the script.
 
 ESLint is pinned to **9.x**: `eslint-plugin-lodash` is unmaintained and calls `context.getSourceCode`,
 removed in ESLint 10. `eslint-plugin-es-x` is pinned to 9.x for the same reason (its 10.x needs
